@@ -139,6 +139,13 @@
    "failure": "no independent replication",
    "status": "BLOCKED",
    "evidence": "CAIN43_REPRODUCTION_PACKAGE"
+  },
+  {
+   "id": "C43-F12",
+   "failure": "SOC-1 60-seed powered test: P1 -0.0005, P2 +0.0062, P3 +0.0121, L4 +0.0077; all below 0.02 SESOI; Gate F FAIL",
+   "status": "FAILED_PRESERVED",
+   "evidence": "../CAIN42_SUPREME_REMEDIATION_2026-12-11/COMPUTE_MATCHED_EXPERIMENT/artifacts/RESULTS.json",
+   "note": "Independent confirmation of the null on a different engine (KSR-92), 60 seeds, MDE 0.006-0.009"
   }
  ],
  "summary": {

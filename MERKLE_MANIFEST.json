@@ -3,8 +3,8 @@
  "package": "CAIN43_GENESIS_2026-12-11",
  "merkle_scheme": "domain-separated binary",
  "file_count": 124,
- "total_bytes": 1928753,
- "merkle_root": "f72a8b35e62f9e12873782462335a6dcd8bd87b4a0333772ccc29e62aac01c10",
+ "total_bytes": 1931299,
+ "merkle_root": "35125b967a9866822ae19d3322965708c73e86162ab734ff6fd0edf0d974648c",
  "excluded": [
   "CAIN43_LOGS/package_integrity.log",
   "FINAL_OMEGA_SEAL_RECORD.json",
@@ -105,8 +105,8 @@
   },
   {
    "path": "CAIN43_EVIDENCE_REGISTRY.json",
-   "sha256": "e469251c05b93005bef7994b3b7dac15c8c237e353bd5373511c8ac63073e7b4",
-   "bytes": 4287
+   "sha256": "d376016388f7c7ab92904d2259f31547ecd3f5b5d2c93fe8ccfbc64513898ba4",
+   "bytes": 4866
   },
   {
    "path": "CAIN43_EVIDENCE_WEIGHTED_MEMORY/MEMORY_TESTS.json",
@@ -155,13 +155,13 @@
   },
   {
    "path": "CAIN43_FAILURE_REGISTER.json",
-   "sha256": "7de9e480c53a1d1efbd4f8a45d29465871ba9141e3f3cbb20934caa86126b7be",
-   "bytes": 4356
+   "sha256": "b25db2cf31faba3ffd7ee31dd10f8268c862388f1c9ad099981d9231a803f870",
+   "bytes": 4762
   },
   {
    "path": "CAIN43_FINAL_RESEARCH_REPORT.md",
-   "sha256": "86b57fe50715361a06f892cee101ada62cd578f451f2dd0c9144ee1c83377954",
-   "bytes": 12581
+   "sha256": "178de5fa2d1ca0b6fc40b6a1fa04734766c37d30f5668332ed8bcd03c7720d15",
+   "bytes": 13533
   },
   {
    "path": "CAIN43_GATE_RESULTS.json",
@@ -210,8 +210,8 @@
   },
   {
    "path": "CAIN43_PUBLIC_DISCLOSURE.md",
-   "sha256": "285d7e54a49baacc98cd2728143d012732f0bda776057cebaa75f3d091469d56",
-   "bytes": 5852
+   "sha256": "815b457f4e5152e0675ad05f601c7e5c3ae720387f0d192e2a2528823a1b58c8",
+   "bytes": 6178
   },
   {
    "path": "CAIN43_REPRODUCTION_PACKAGE/CHECKLIST.md",
@@ -605,8 +605,8 @@
   },
   {
    "path": "CAIN43_VERIFICATION_REPORT.md",
-   "sha256": "20f3ce3e82ca4bb9410b627707c0b0de6e1b31c310ccd78c765883b8c23699f0",
-   "bytes": 7097
+   "sha256": "2fcbd218708422fdd055a3c5688fb471e68e975cf56bde8ad368bf34ddbaa93b",
+   "bytes": 7380
   },
   {
    "path": "DELIVERABLES_INDEX.json",

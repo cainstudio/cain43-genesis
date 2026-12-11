@@ -1,4 +1,4 @@
-merkle_root f72a8b35e62f9e12873782462335a6dcd8bd87b4a0333772ccc29e62aac01c10 match True
+merkle_root 35125b967a9866822ae19d3322965708c73e86162ab734ff6fd0edf0d974648c match True
 seal_signature OK
 seal_root_match True
 sha256sums_bad 0

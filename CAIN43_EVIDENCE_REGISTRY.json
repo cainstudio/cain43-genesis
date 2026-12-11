@@ -131,6 +131,25 @@
    "value": 0,
    "evidence": "CAIN43_REPRODUCTION_PACKAGE",
    "limitation": "no unaffiliated team"
+  },
+  {
+   "id": "C43-15",
+   "claim": "Powered 60-seed SOC-1 replication of the KSR-92 second-order test",
+   "classification": "FAILED",
+   "value": {
+    "P1_vs_compute_matched": -0.000517,
+    "P2_vs_frozen": 0.006191,
+    "P3_vs_reset": 0.012098,
+    "L4": 0.007726
+   },
+   "p": {
+    "P1": 0.82066897,
+    "P2": 0.0215864,
+    "P3": 0.00028346,
+    "L4": 0.04819278
+   },
+   "evidence": "../CAIN42_SUPREME_REMEDIATION_2026-12-11/COMPUTE_MATCHED_EXPERIMENT/artifacts/RESULTS.json",
+   "limitation": "effect sizes below 0.02 SESOI; gate_F FAIL; same-team, not independent"
   }
  ],
  "classification_taxonomy": [

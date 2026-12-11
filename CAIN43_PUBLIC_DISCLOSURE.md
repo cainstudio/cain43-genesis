@@ -141,6 +141,14 @@ No unaffiliated team has executed it. **Independent replications: 0.**
 | Public surface consistency | **PASS** at snapshot |
 | Governed execution | **PARTIAL** |
 
+
+## 8A. The 60-seed confirmation
+
+A separate powered SOC-1 test on the KSR-92 engine (60 seeds, MDE 0.006–0.009)
+also failed Gate F: P1 vs compute-matched **−0.0005** (p=0.82), P2 vs frozen
+**+0.0062**, P3 vs reset **+0.0121**, Level 4 **+0.0077** — all below the 0.02
+SESOI. Two engines, two seed sets, the same null.
+
 ---
 
 ## 9. What is still not true

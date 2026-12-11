@@ -158,6 +158,14 @@ external evaluator. The causal and planning baseline failures are preserved.
 
 See `CAIN43_SECURITY_REVIEW/REVIEW_STATUS.json`.
 
+
+## 8A. SOC-1 powered confirmation
+
+A 60-seed KSR-92 test (MDE80 0.006–0.009) also failed Gate F: P1 −0.000517
+(p=0.821), P2 +0.006191, P3 +0.012098, L4 +0.007726, all below the 0.02 SESOI.
+`gate_F: FAIL`, `SECOND_ORDER_NOT_ESTABLISHED`. Same team; not independent
+replication.
+
 ---
 
 ## 9. Reproduction package

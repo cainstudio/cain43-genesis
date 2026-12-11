@@ -150,6 +150,24 @@ architectures, the same null. This strengthens the conclusion that the
 substrate/procedure space, not the particular recursive implementation, is the
 binding constraint.
 
+
+## 8A. Powered SOC-1 confirmation (60 seeds, KSR-92 engine)
+
+A separate parallel 60-seed test on the KSR-92 engine (drand round 6719521,
+MDE80 0.006–0.009, below the 0.02 SESOI) also failed Gate F:
+
+| Contrast | Effect | 95% CI | p | Decision |
+|---|---:|---|---:|---|
+| P1 vs compute-matched | −0.000517 | [−0.005057, +0.004023] | 0.821 | INFORMATIVE_NULL |
+| P2 vs frozen | +0.006191 | [+0.000942, +0.011439] | 0.022 | SIGNIFICANT_BELOW_SESOI |
+| P3 vs reset/single-gen | +0.012098 | [+0.005827, +0.018369] | 0.00028 | SIGNIFICANT_BELOW_SESOI |
+| Level 4 | +0.007726 | [+0.000063, +0.015389] | 0.048 | SIGNIFICANT_BELOW_SESOI |
+| S1 vs human shared model | +0.002180 | [−0.003253, +0.007614] | 0.425 | INFORMATIVE_NULL |
+
+`gate_F: FAIL`, `verdict: SECOND_ORDER_NOT_ESTABLISHED`. This is a second
+architecture/engine and a second seed set reaching the same conclusion. It
+strengthens the null; it is not independent replication (same team).
+
 ---
 
 ## 9. Part VIII — security and governance
