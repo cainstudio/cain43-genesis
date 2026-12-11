@@ -1,0 +1,151 @@
+{
+ "schema": "cain42.cain43.failure_register.v1",
+ "generated_at": "2026-12-11T20:10:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "inherited_from_cain42": [
+  {
+   "id": "F1",
+   "failure": "second-order +0.0467 < 0.05 SESOI",
+   "status": "CARRIED_FORWARD",
+   "evidence": "CAIN42_SUPREME_REMEDIATION_2026-12-11/SECOND_ORDER_RSI/artifacts/RESULTS.json"
+  },
+  {
+   "id": "F2",
+   "failure": "human meta 0.83 vs FULL 0.7433",
+   "status": "CARRIED_FORWARD",
+   "evidence": "same"
+  },
+  {
+   "id": "F3",
+   "failure": "human uses fewer eval_ops",
+   "status": "CARRIED_FORWARD",
+   "evidence": "same"
+  },
+  {
+   "id": "F4",
+   "failure": "4x frozen control ties",
+   "status": "CARRIED_FORWARD",
+   "evidence": "same"
+  },
+  {
+   "id": "F5",
+   "failure": "no-memory ablation beats FULL (compute-confounded)",
+   "status": "RESOLVED_BY_FACTORIAL",
+   "evidence": "CAIN43_EVIDENCE_WEIGHTED_MEMORY/artifacts/FACTORIAL_RESULTS.json"
+  },
+  {
+   "id": "F6",
+   "failure": "transfer null/underpowered",
+   "status": "CARRIED_FORWARD",
+   "evidence": "CAIN43_TRANSFER_RESULTS.json"
+  },
+  {
+   "id": "F7",
+   "failure": "KSR-92 original false-ID 1.43% > 1%",
+   "status": "PARTIAL_REMEDIATION",
+   "evidence": "CAIN42.../KSR92_RELIABILITY_REMEDIATION"
+  },
+  {
+   "id": "F8",
+   "failure": "verifier accepted T6 forgery",
+   "status": "PARTIAL_REMEDIATION",
+   "evidence": "CAIN43_SECURITY_REVIEW/REVIEW_STATUS.json"
+  },
+  {
+   "id": "F9",
+   "failure": "paid review independence unverified",
+   "status": "OPEN",
+   "evidence": "CAIN42.../EXTERNAL_REVIEW_REGISTER.json"
+  },
+  {
+   "id": "F10",
+   "failure": "independent replications 0",
+   "status": "BLOCKED",
+   "evidence": "CAIN43_REPRODUCTION_PACKAGE"
+  }
+ ],
+ "new_cain43": [
+  {
+   "id": "C43-F1",
+   "failure": "ADAPTIVE \u2212 HUMAN = -0.051667 (95% CI -0.075 to -0.028), p=4.02e-06",
+   "status": "FAILED",
+   "evidence": "CAIN43_ADAPTIVE_DISCOVERY_ENGINE/artifacts/RESULTS.json",
+   "note": "adaptive uses 26,628 ops vs human 9,396; it loses while spending more"
+  },
+  {
+   "id": "C43-F2",
+   "failure": "ADAPTIVE \u2212 FULL = +0.003333, p=0.763",
+   "status": "INFORMATIVE_NULL",
+   "evidence": "same",
+   "note": "adaptive step does not improve the original recursive arm"
+  },
+  {
+   "id": "C43-F3",
+   "failure": "ADAPTIVE \u2212 FROZEN_3X = +0.061667 (Holm p=0.0014)",
+   "status": "PASS_FIRST_ORDER",
+   "evidence": "same",
+   "note": "first-order advantage over compute-matched frozen, not over human"
+  },
+  {
+   "id": "C43-F4",
+   "failure": "memory effect +0.018333 < 0.05 SESOI (p=0.216)",
+   "status": "FAILED",
+   "evidence": "CAIN43_EVIDENCE_WEIGHTED_MEMORY/artifacts/FACTORIAL_RESULTS.json",
+   "note": "memory does not earn its place at matched 3x compute"
+  },
+  {
+   "id": "C43-F5",
+   "failure": "diagnosis effect +0.023333 < 0.05 SESOI (p=0.069)",
+   "status": "FAILED",
+   "evidence": "same",
+   "note": "diagnosis does not earn its place at matched compute"
+  },
+  {
+   "id": "C43-F6",
+   "failure": "verified-only memory +0.001667 (p=0.317)",
+   "status": "INFORMATIVE_NULL",
+   "evidence": "same",
+   "note": "filter is neutral"
+  },
+  {
+   "id": "C43-F7",
+   "failure": "Level 2 inherit FAIL; Level 3 improve-the-improver FAIL; Level 4 compound FAIL",
+   "status": "FAILED",
+   "evidence": "CAIN43_META_IMPROVEMENT_ENGINE/META_IMPROVEMENT_ANALYSIS.json",
+   "note": "only Level 1 first-order discovery passes"
+  },
+  {
+   "id": "C43-F8",
+   "failure": "invented composition transfers 9/26 to seq_sum",
+   "status": "FAILED_TRANSFER",
+   "evidence": "CAIN43_INVENTION_ENGINE/INVENTION_RESULTS.json",
+   "note": "family-specific"
+  },
+  {
+   "id": "C43-F9",
+   "failure": "causal baseline 0.583 < random 0.667; planning 0.75",
+   "status": "FAILED_BASELINE",
+   "evidence": "CAIN43_CROSS_DOMAIN_BENCHMARK/BENCHMARK8_RESULTS.json",
+   "note": "CAIN-43 not tested on these domains"
+  },
+  {
+   "id": "C43-F10",
+   "failure": "external security review not performed",
+   "status": "BLOCKED",
+   "evidence": "CAIN43_SECURITY_REVIEW/REVIEW_STATUS.json"
+  },
+  {
+   "id": "C43-F11",
+   "failure": "no independent replication",
+   "status": "BLOCKED",
+   "evidence": "CAIN43_REPRODUCTION_PACKAGE"
+  }
+ ],
+ "summary": {
+  "failed": 7,
+  "informative_null": 2,
+  "partial": 2,
+  "blocked": 3,
+  "pass_first_order": 1
+ }
+}

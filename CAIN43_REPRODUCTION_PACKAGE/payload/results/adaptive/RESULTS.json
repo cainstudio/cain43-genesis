@@ -1,0 +1,250 @@
+{
+ "schema": "cain42.cain43.adaptive.results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "experiment_id": "CAIN43-AD-2026-12-11",
+ "n_seeds": 20,
+ "arms": {
+  "ADAPTIVE": {
+   "final_all_solve_rate": 0.758333,
+   "transfer_dynamic_rate": 0.615,
+   "eval_ops_total": 26628.5
+  },
+  "FULL": {
+   "final_all_solve_rate": 0.755,
+   "transfer_dynamic_rate": 0.59,
+   "eval_ops_total": 27807.7
+  },
+  "HUMAN": {
+   "final_all_solve_rate": 0.81,
+   "transfer_dynamic_rate": 0.705,
+   "eval_ops_total": 9396.5
+  },
+  "FROZEN_3X": {
+   "final_all_solve_rate": 0.696667,
+   "transfer_dynamic_rate": 0.53,
+   "eval_ops_total": 26997.5
+  },
+  "FROZEN_4X": {
+   "final_all_solve_rate": 0.733333,
+   "transfer_dynamic_rate": 0.575,
+   "eval_ops_total": 31730.0
+  },
+  "VERIFIED_MEMORY": {
+   "final_all_solve_rate": 0.761667,
+   "transfer_dynamic_rate": 0.59,
+   "eval_ops_total": 27882
+  },
+  "NO_MEMORY": {
+   "final_all_solve_rate": 0.793333,
+   "transfer_dynamic_rate": 0.685,
+   "eval_ops_total": 48588.3
+  },
+  "NO_DIAGNOSIS": {
+   "final_all_solve_rate": 0.788333,
+   "transfer_dynamic_rate": 0.665,
+   "eval_ops_total": 59976.2
+  },
+  "RANDOM": {
+   "final_all_solve_rate": 0.773333,
+   "transfer_dynamic_rate": 0.6,
+   "eval_ops_total": 21552.4
+  },
+  "SINGLE_GENERATION": {
+   "final_all_solve_rate": 0.733333,
+   "transfer_dynamic_rate": 0.66,
+   "eval_ops_total": 15954.4
+  },
+  "COMPUTE_MATCHED": {
+   "final_all_solve_rate": 0.526667,
+   "transfer_dynamic_rate": 0.57,
+   "eval_ops_total": 46984.4
+  }
+ },
+ "primary": {
+  "n": 20,
+  "mean": -0.051667,
+  "sd": 0.050117,
+  "se": 0.011206,
+  "t": -4.6104,
+  "p_two_sided": 4.02e-06,
+  "p_one_sided": 0.99999799,
+  "ci95": [
+   -0.075122,
+   -0.028212
+  ],
+  "contrast": "ADAPTIVE - HUMAN",
+  "sesoi": 0.05,
+  "ratios": {
+   "HUMAN": 0.3528738006271476,
+   "FROZEN_3X": 1.0138573333082974,
+   "FROZEN_4X": 1.1915804495183733,
+   "COMPUTE_MATCHED": 1.7644403552584638
+  },
+  "compute_ratio": 0.3528738006271476,
+  "control": "HUMAN",
+  "compute_note": "HUMAN uses fewer actual eval_ops; adaptive must exceed it by the SESOI to claim a gain.",
+  "verdict": "NO_ADAPTIVE_GAIN_OVER_HUMAN"
+ },
+ "secondary": [
+  {
+   "n": 20,
+   "mean": -0.051667,
+   "sd": 0.050117,
+   "se": 0.011206,
+   "t": -4.6104,
+   "p_two_sided": 4.02e-06,
+   "p_one_sided": 0.99999799,
+   "ci95": [
+    -0.075122,
+    -0.028212
+   ],
+   "id": "S1",
+   "control": "HUMAN",
+   "p_holm": 3.618e-05
+  },
+  {
+   "n": 20,
+   "mean": 0.003333,
+   "sd": 0.049441,
+   "se": 0.011055,
+   "t": 0.3015,
+   "p_two_sided": 0.7630246,
+   "p_one_sided": 0.3815123,
+   "ci95": [
+    -0.019806,
+    0.026472
+   ],
+   "id": "S2",
+   "control": "FULL",
+   "p_holm": 1
+  },
+  {
+   "n": 20,
+   "mean": 0.061667,
+   "sd": 0.073568,
+   "se": 0.01645,
+   "t": 3.7487,
+   "p_two_sided": 0.00017779,
+   "p_one_sided": 8.889e-05,
+   "ci95": [
+    0.027236,
+    0.096097
+   ],
+   "id": "S3",
+   "control": "FROZEN_3X",
+   "p_holm": 0.00142232
+  },
+  {
+   "n": 20,
+   "mean": 0.025,
+   "sd": 0.045724,
+   "se": 0.010224,
+   "t": 2.4452,
+   "p_two_sided": 0.01447704,
+   "p_one_sided": 0.00723852,
+   "ci95": [
+    0.003601,
+    0.046399
+   ],
+   "id": "S4",
+   "control": "FROZEN_4X",
+   "p_holm": 0.08686224
+  },
+  {
+   "n": 20,
+   "mean": -0.003333,
+   "sd": 0.051753,
+   "se": 0.011572,
+   "t": -0.288,
+   "p_two_sided": 0.77331294,
+   "p_one_sided": 0.61334353,
+   "ci95": [
+    -0.027554,
+    0.020887
+   ],
+   "id": "S5",
+   "control": "VERIFIED_MEMORY",
+   "p_holm": 1
+  },
+  {
+   "n": 20,
+   "mean": -0.035,
+   "sd": 0.046485,
+   "se": 0.010394,
+   "t": -3.3672,
+   "p_two_sided": 0.00075925,
+   "p_one_sided": 0.99962038,
+   "ci95": [
+    -0.056755,
+    -0.013245
+   ],
+   "id": "S6",
+   "control": "NO_MEMORY",
+   "p_holm": 0.00531475
+  },
+  {
+   "n": 20,
+   "mean": -0.03,
+   "sd": 0.061082,
+   "se": 0.013658,
+   "t": -2.1965,
+   "p_two_sided": 0.02805879,
+   "p_one_sided": 0.9859706,
+   "ci95": [
+    -0.058587,
+    -0.001413
+   ],
+   "id": "S7",
+   "control": "NO_DIAGNOSIS",
+   "p_holm": 0.11223516
+  },
+  {
+   "n": 20,
+   "mean": -0.015,
+   "sd": 0.05127,
+   "se": 0.011464,
+   "t": -1.3084,
+   "p_two_sided": 0.19073877,
+   "p_one_sided": 0.90463062,
+   "ci95": [
+    -0.038995,
+    0.008995
+   ],
+   "id": "S8",
+   "control": "RANDOM",
+   "p_holm": 0.57221631
+  },
+  {
+   "n": 20,
+   "mean": 0.025,
+   "sd": 0.045724,
+   "se": 0.010224,
+   "t": 2.4452,
+   "p_two_sided": 0.01447704,
+   "p_one_sided": 0.00723852,
+   "ci95": [
+    0.003601,
+    0.046399
+   ],
+   "id": "S9",
+   "control": "SINGLE_GENERATION",
+   "p_holm": 0.08686224
+  },
+  {
+   "n": 20,
+   "mean": 0.231667,
+   "sd": 0.070483,
+   "se": 0.01576,
+   "t": 14.6992,
+   "p_two_sided": 0.0,
+   "p_one_sided": 0.0,
+   "ci95": [
+    0.19868,
+    0.264653
+   ],
+   "id": "S10",
+   "control": "COMPUTE_MATCHED",
+   "p_holm": 0
+  }
+ ]
+}

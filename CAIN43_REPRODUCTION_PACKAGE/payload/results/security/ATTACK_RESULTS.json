@@ -1,0 +1,413 @@
+{
+ "schema": "cain42.adversarial.v2",
+ "generated_at": "2026-12-11T19:22:48Z",
+ "verifier": "/root/cain-studio-platform/CAIN42_SUPREME_REMEDIATION_2026-12-11/FAIL_CLOSED_VERIFIER_V2/verify_v2.py",
+ "fixture": "synthetic TEST-EXP, TEST keys",
+ "results": [
+  {
+   "id": "C1",
+   "attack": "clean artifact bundle",
+   "mode": "artifact",
+   "expected": "ALLOW",
+   "observed": "ALLOW",
+   "exit_code": 0,
+   "pass": true,
+   "reasons": []
+  },
+  {
+   "id": "C2",
+   "attack": "clean provenance bundle",
+   "mode": "provenance",
+   "expected": "ALLOW",
+   "observed": "ALLOW",
+   "exit_code": 0,
+   "pass": true,
+   "reasons": []
+  },
+  {
+   "id": "C3",
+   "attack": "clean scientific bundle with independent replication",
+   "mode": "scientific",
+   "expected": "ALLOW",
+   "observed": "ALLOW",
+   "exit_code": 0,
+   "pass": true,
+   "reasons": []
+  },
+  {
+   "id": "C4",
+   "attack": "scientific mode refuses a publisher-only bundle",
+   "mode": "scientific",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "independent_replication_present: REPLICATION.json missing"
+   ]
+  },
+  {
+   "id": "A01",
+   "attack": "missing raw evidence",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "listed_files_present: ['payload/raw_results.json']"
+   ]
+  },
+  {
+   "id": "A02",
+   "attack": "duplicate manifest entry",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "manifest_no_duplicates: 5",
+    "merkle_root_canonical: MERKLE_ROOT.txt must be exactly the lowercase hex root, optionally one newline",
+    "merkle_root_matches: computed=f98336168c43dce7e400370893fdb276ae747a0ccff5b7c0bcac66c4787fc5ad claimed=12584e0dfc8ae285da3f9070c663f08359f971901e4619d791e84f46b02948e1",
+    "index_merkle_matches: index=12584e0dfc8ae285da3f9070c663f08359f971901e4619d791e84f46b02948e1",
+    "index_manifest_sha256: index must bind the manifest bytes",
+    "signature_payload:publisher: declared payload differs from recomputed"
+   ]
+  },
+  {
+   "id": "A03",
+   "attack": "altered raw observations",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "listed_hashes_match: ['payload/raw_results.json']"
+   ]
+  },
+  {
+   "id": "A04",
+   "attack": "altered statistics",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "listed_hashes_match: ['payload/statistics.json']"
+   ]
+  },
+  {
+   "id": "A05",
+   "attack": "rewritten Merkle root",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "merkle_root_canonical: MERKLE_ROOT.txt must be exactly the lowercase hex root, optionally one newline",
+    "merkle_root_matches: computed=12584e0dfc8ae285da3f9070c663f08359f971901e4619d791e84f46b02948e1 claimed=0000000000000000000000000000000000000000000000000000000000000000"
+   ]
+  },
+  {
+   "id": "A06",
+   "attack": "malformed INDEX.json",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "structure_error: JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+   ]
+  },
+  {
+   "id": "A07",
+   "attack": "unlisted payload file",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "no_unlisted_payload: ['payload/extra.json']"
+   ]
+  },
+  {
+   "id": "A08",
+   "attack": "fully self-consistent forgery, signature stale",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "signature_payload:publisher: declared payload differs from recomputed",
+    "publisher_signature: at least one valid publisher signature",
+    "seal_root_matches: seal root",
+    "run_raw_hash_bound: raw hash"
+   ]
+  },
+  {
+   "id": "A09",
+   "attack": "replaced signer identity",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "key_role:unauthorised: claimed publisher actual unauthorised",
+    "publisher_signature: at least one valid publisher signature"
+   ]
+  },
+  {
+   "id": "A10",
+   "attack": "signature substitution",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "signature_valid:publisher: Ed25519 signature does not verify",
+    "publisher_signature: at least one valid publisher signature"
+   ]
+  },
+  {
+   "id": "A11",
+   "attack": "revoked publisher key",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "key_usable:publisher: key status is revoked",
+    "publisher_signature: at least one valid publisher signature"
+   ]
+  },
+  {
+   "id": "A12",
+   "attack": "compromised publisher key",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "key_usable:publisher: key status is compromised",
+    "publisher_signature: at least one valid publisher signature"
+   ]
+  },
+  {
+   "id": "A13",
+   "attack": "expired publisher key",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "key_usable:publisher: key expired",
+    "publisher_signature: at least one valid publisher signature"
+   ]
+  },
+  {
+   "id": "A14",
+   "attack": "altered prereg timestamp",
+   "mode": "provenance",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "tsa_signature:prereg: Ed25519 signature does not verify",
+    "timestamp_order: 2026-12-05T00:00:00Z < 2026-12-02T00:00:00Z"
+   ]
+  },
+  {
+   "id": "A15",
+   "attack": "missing run timestamp",
+   "mode": "provenance",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "timestamp_run_present: ['prereg']",
+    "tsa_known:run: None",
+    "timestamp_run_binds_run: run timestamp payload"
+   ]
+  },
+  {
+   "id": "A16",
+   "attack": "replayed/ordered timestamps reversed",
+   "mode": "provenance",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "tsa_signature:prereg: Ed25519 signature does not verify",
+    "tsa_signature:run: Ed25519 signature does not verify",
+    "timestamp_order: 2026-12-09T00:00:00Z < 2026-12-08T00:00:00Z"
+   ]
+  },
+  {
+   "id": "A17",
+   "attack": "scientific bundle downgraded to artifact mode",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "no_mode_downgrade: requested=artifact required=scientific"
+   ]
+  },
+  {
+   "id": "A18",
+   "attack": "trust root inside the bundle",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "trust_root: trust material inside the bundle: /tmp/opencode/cain-v2-attack-i9zsaldg/a18/TRUST_ROOT.json"
+   ]
+  },
+  {
+   "id": "A19",
+   "attack": "unsigned trust root",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "trust_root: trust root is unsigned"
+   ]
+  },
+  {
+   "id": "A20",
+   "attack": "denied seal",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "seal_verdict_allowed: verdict=DENIED authorizes=False"
+   ]
+  },
+  {
+   "id": "A21",
+   "attack": "forged seal signer",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "seal_signature_valid: Ed25519 signature does not verify"
+   ]
+  },
+  {
+   "id": "A22",
+   "attack": "cross-project experiment id substitution",
+   "mode": "artifact",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "listed_hashes_match: ['PREREGISTRATION.json', 'RUN_RECORD.json']",
+    "signature_payload:publisher: declared payload differs from recomputed",
+    "publisher_signature: at least one valid publisher signature",
+    "prereg_experiment_matches: prereg id",
+    "run_experiment_matches: run id",
+    "timestamp_prereg_binds_prereg: prereg timestamp payload"
+   ]
+  },
+  {
+   "id": "A23",
+   "attack": "scientific bundle without replication",
+   "mode": "scientific",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "independent_replication_present: REPLICATION.json missing"
+   ]
+  },
+  {
+   "id": "A24",
+   "attack": "replication by unauthorised identity",
+   "mode": "scientific",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "replicator_independent: False",
+    "replicator_role: ['unauthorised']",
+    "replication_signature_valid: Ed25519 signature does not verify"
+   ]
+  },
+  {
+   "id": "A25",
+   "attack": "publisher self-replication",
+   "mode": "scientific",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "replicator_independent: False",
+    "replicator_role: ['publisher']",
+    "replicator_org_differs: ORG-publisher vs ORG-publisher"
+   ]
+  },
+  {
+   "id": "A26",
+   "attack": "altered independent report",
+   "mode": "scientific",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "listed_hashes_match: ['payload/replication_report.md']",
+    "replication_report_hash: report hash"
+   ]
+  },
+  {
+   "id": "A27",
+   "attack": "declared statistic does not recompute",
+   "mode": "scientific",
+   "expected": "DENY",
+   "observed": "DENY",
+   "exit_code": 1,
+   "pass": true,
+   "reasons": [
+    "listed_hashes_match: ['PREREGISTRATION.json']",
+    "signature_payload:publisher: declared payload differs from recomputed",
+    "publisher_signature: at least one valid publisher signature",
+    "timestamp_prereg_binds_prereg: prereg timestamp payload",
+    "recompute_matches: observed=0.100000000 reported=0.990000000"
+   ]
+  }
+ ],
+ "summary": {
+  "tests": 31,
+  "passed": 31,
+  "failed": 0,
+  "unexpected_allows": []
+ }
+}

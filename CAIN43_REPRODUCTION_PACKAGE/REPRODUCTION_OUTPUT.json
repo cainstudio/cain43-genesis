@@ -1,0 +1,159 @@
+{
+ "schema": "cain42.cain43.reproduction_output.v1",
+ "steps": [
+  {
+   "name": "invention.py",
+   "cmd": "/usr/bin/python3 invention.py",
+   "returncode": 0,
+   "out": "{\n \"guided_validated\": 3,\n \"random_validated\": 1,\n \"guided_reused\": 2,\n \"random_reused\": 2\n}\n",
+   "err": ""
+  },
+  {
+   "name": "experimental.py",
+   "cmd": "/usr/bin/python3 experimental.py",
+   "returncode": 0,
+   "out": "{\n \"tests\": 8,\n \"passed\": 8,\n \"failed\": 0\n}\nPASS X1 true positive confirmed :: CONFIRMED\nPASS X2 significant below SESOI :: SIGNIFICANT_BELOW_SESOI\nPASS X3 null is not confirmed :: INFORMATIVE_NULL\nPASS X4 negative detected :: NEGATIVE\nPASS X5 underpowered flagged :: UNDERPOWERED\nPASS X6 compute mismatch rejected :: {'ratio': 1.5, 'matched': False, 'rule': 'control/treatment in [0.90, 1.10]'}\nPASS X7 compute match accepted :: {'ratio': 1.01, 'matched': True, 'rule': 'control/treatment in [0.90, 1.10]'}\nPASS X8 forged statistic detected :: {'claimed': 0.9, 'recomputed': 0.1, 'ok': False}\n",
+   "err": ""
+  },
+  {
+   "name": "memory.py",
+   "cmd": "/usr/bin/python3 memory.py",
+   "returncode": 0,
+   "out": "{\n \"tests\": 8,\n \"passed\": 8,\n \"failed\": 0\n}\n",
+   "err": ""
+  }
+ ],
+ "adaptive": {
+  "primary": {
+   "n": 20,
+   "mean": -0.051667,
+   "sd": 0.050117,
+   "se": 0.011206,
+   "t": -4.6104,
+   "p_two_sided": 4.02e-06,
+   "p_one_sided": 0.99999799,
+   "ci95": [
+    -0.075122,
+    -0.028212
+   ],
+   "contrast": "ADAPTIVE - HUMAN",
+   "sesoi": 0.05,
+   "ratios": {
+    "HUMAN": 0.3528738006271476,
+    "FROZEN_3X": 1.0138573333082974,
+    "FROZEN_4X": 1.1915804495183733,
+    "COMPUTE_MATCHED": 1.7644403552584638
+   },
+   "compute_ratio": 0.3528738006271476,
+   "control": "HUMAN",
+   "compute_note": "HUMAN uses fewer actual eval_ops; adaptive must exceed it by the SESOI to claim a gain.",
+   "verdict": "NO_ADAPTIVE_GAIN_OVER_HUMAN"
+  },
+  "arms": {
+   "ADAPTIVE": {
+    "final_all_solve_rate": 0.758333,
+    "transfer_dynamic_rate": 0.615,
+    "eval_ops_total": 26628.5
+   },
+   "FULL": {
+    "final_all_solve_rate": 0.755,
+    "transfer_dynamic_rate": 0.59,
+    "eval_ops_total": 27807.7
+   },
+   "HUMAN": {
+    "final_all_solve_rate": 0.81,
+    "transfer_dynamic_rate": 0.705,
+    "eval_ops_total": 9396.5
+   },
+   "FROZEN_3X": {
+    "final_all_solve_rate": 0.696667,
+    "transfer_dynamic_rate": 0.53,
+    "eval_ops_total": 26997.5
+   },
+   "FROZEN_4X": {
+    "final_all_solve_rate": 0.733333,
+    "transfer_dynamic_rate": 0.575,
+    "eval_ops_total": 31730.0
+   },
+   "VERIFIED_MEMORY": {
+    "final_all_solve_rate": 0.761667,
+    "transfer_dynamic_rate": 0.59,
+    "eval_ops_total": 27882
+   },
+   "NO_MEMORY": {
+    "final_all_solve_rate": 0.793333,
+    "transfer_dynamic_rate": 0.685,
+    "eval_ops_total": 48588.3
+   },
+   "NO_DIAGNOSIS": {
+    "final_all_solve_rate": 0.788333,
+    "transfer_dynamic_rate": 0.665,
+    "eval_ops_total": 59976.2
+   },
+   "RANDOM": {
+    "final_all_solve_rate": 0.773333,
+    "transfer_dynamic_rate": 0.6,
+    "eval_ops_total": 21552.4
+   },
+   "SINGLE_GENERATION": {
+    "final_all_solve_rate": 0.733333,
+    "transfer_dynamic_rate": 0.66,
+    "eval_ops_total": 15954.4
+   },
+   "COMPUTE_MATCHED": {
+    "final_all_solve_rate": 0.526667,
+    "transfer_dynamic_rate": 0.57,
+    "eval_ops_total": 46984.4
+   }
+  }
+ },
+ "factorial": {
+  "decision": {
+   "memory_earns_place": false,
+   "diagnosis_earns_place": false,
+   "verified_filter_improves": false,
+   "sesoi": 0.05,
+   "note": "A negative memory effect means removing memory improves performance; the memory does not earn its place. The NO_DIAGNOSIS cell in the historical engine also removes memory; the NO_DIAG_MEMORY cell adds it back without diagnosis, which separates the two factors."
+  },
+  "contrasts": {
+   "memory_effect_FULL_minus_NO_MEMORY": {
+    "n": 20,
+    "mean": 0.018333,
+    "sd": 0.066205,
+    "p_two_sided": 0.21555962
+   },
+   "diagnosis_effect_FULL_minus_NO_DIAGNOSIS": {
+    "n": 20,
+    "mean": 0.023333,
+    "sd": 0.057328,
+    "p_two_sided": 0.06872691
+   },
+   "verified_memory_minus_FULL": {
+    "n": 20,
+    "mean": 0.001667,
+    "sd": 0.007454,
+    "p_two_sided": 0.31731051
+   },
+   "interaction": {
+    "n": 20,
+    "mean": 0.015,
+    "sd": 0.095191,
+    "p_two_sided": 0.48099266
+   }
+  }
+ },
+ "checks": {
+  "adaptive_loses_to_human": true,
+  "adaptive_beats_frozen": true,
+  "memory_not_earned": true,
+  "diagnosis_not_earned": true,
+  "verified_filter_neutral": true,
+  "invention_guided_beats_random": true,
+  "experimental_8_of_8": true,
+  "memory_8_of_8": true,
+  "benchmark_8_domains": true,
+  "meta_L1_pass_L2_L3_L4_fail": true,
+  "security_partial_not_deployed": true
+ },
+ "overall": "MATCH"
+}

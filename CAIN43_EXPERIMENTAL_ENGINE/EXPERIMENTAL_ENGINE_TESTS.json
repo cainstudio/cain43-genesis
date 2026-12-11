@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.cain43.experimental.tests.v1",
+ "tests": 8,
+ "passed": 8,
+ "failed": 0,
+ "results": [
+  {
+   "id": "X1",
+   "name": "true positive confirmed",
+   "pass": true,
+   "detail": "CONFIRMED"
+  },
+  {
+   "id": "X2",
+   "name": "significant below SESOI",
+   "pass": true,
+   "detail": "SIGNIFICANT_BELOW_SESOI"
+  },
+  {
+   "id": "X3",
+   "name": "null is not confirmed",
+   "pass": true,
+   "detail": "INFORMATIVE_NULL"
+  },
+  {
+   "id": "X4",
+   "name": "negative detected",
+   "pass": true,
+   "detail": "NEGATIVE"
+  },
+  {
+   "id": "X5",
+   "name": "underpowered flagged",
+   "pass": true,
+   "detail": "UNDERPOWERED"
+  },
+  {
+   "id": "X6",
+   "name": "compute mismatch rejected",
+   "pass": true,
+   "detail": {
+    "ratio": 1.5,
+    "matched": false,
+    "rule": "control/treatment in [0.90, 1.10]"
+   }
+  },
+  {
+   "id": "X7",
+   "name": "compute match accepted",
+   "pass": true,
+   "detail": {
+    "ratio": 1.01,
+    "matched": true,
+    "rule": "control/treatment in [0.90, 1.10]"
+   }
+  },
+  {
+   "id": "X8",
+   "name": "forged statistic detected",
+   "pass": true,
+   "detail": {
+    "claimed": 0.9,
+    "recomputed": 0.1,
+    "ok": false
+   }
+  }
+ ]
+}

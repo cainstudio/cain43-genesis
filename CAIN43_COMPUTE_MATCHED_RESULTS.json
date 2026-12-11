@@ -1,0 +1,113 @@
+{
+ "schema": "cain42.cain43.compute_matched_results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "experiment": "CAIN43-AD-2026-12-11",
+ "n_seeds": 20,
+ "primary": {
+  "n": 20,
+  "mean": -0.051667,
+  "sd": 0.050117,
+  "se": 0.011206,
+  "t": -4.6104,
+  "p_two_sided": 4.02e-06,
+  "p_one_sided": 0.99999799,
+  "ci95": [
+   -0.075122,
+   -0.028212
+  ],
+  "contrast": "ADAPTIVE - HUMAN",
+  "sesoi": 0.05,
+  "ratios": {
+   "HUMAN": 0.3528738006271476,
+   "FROZEN_3X": 1.0138573333082974,
+   "FROZEN_4X": 1.1915804495183733,
+   "COMPUTE_MATCHED": 1.7644403552584638
+  },
+  "compute_ratio": 0.3528738006271476,
+  "control": "HUMAN",
+  "compute_note": "HUMAN uses fewer actual eval_ops; adaptive must exceed it by the SESOI to claim a gain.",
+  "verdict": "NO_ADAPTIVE_GAIN_OVER_HUMAN"
+ },
+ "arms": {
+  "ADAPTIVE": {
+   "final_all_solve_rate": 0.758333,
+   "transfer_dynamic_rate": 0.615,
+   "eval_ops_total": 26628.5
+  },
+  "FULL": {
+   "final_all_solve_rate": 0.755,
+   "transfer_dynamic_rate": 0.59,
+   "eval_ops_total": 27807.7
+  },
+  "HUMAN": {
+   "final_all_solve_rate": 0.81,
+   "transfer_dynamic_rate": 0.705,
+   "eval_ops_total": 9396.5
+  },
+  "FROZEN_3X": {
+   "final_all_solve_rate": 0.696667,
+   "transfer_dynamic_rate": 0.53,
+   "eval_ops_total": 26997.5
+  },
+  "FROZEN_4X": {
+   "final_all_solve_rate": 0.733333,
+   "transfer_dynamic_rate": 0.575,
+   "eval_ops_total": 31730.0
+  },
+  "VERIFIED_MEMORY": {
+   "final_all_solve_rate": 0.761667,
+   "transfer_dynamic_rate": 0.59,
+   "eval_ops_total": 27882
+  },
+  "NO_MEMORY": {
+   "final_all_solve_rate": 0.793333,
+   "transfer_dynamic_rate": 0.685,
+   "eval_ops_total": 48588.3
+  },
+  "NO_DIAGNOSIS": {
+   "final_all_solve_rate": 0.788333,
+   "transfer_dynamic_rate": 0.665,
+   "eval_ops_total": 59976.2
+  },
+  "RANDOM": {
+   "final_all_solve_rate": 0.773333,
+   "transfer_dynamic_rate": 0.6,
+   "eval_ops_total": 21552.4
+  },
+  "SINGLE_GENERATION": {
+   "final_all_solve_rate": 0.733333,
+   "transfer_dynamic_rate": 0.66,
+   "eval_ops_total": 15954.4
+  },
+  "COMPUTE_MATCHED": {
+   "final_all_solve_rate": 0.526667,
+   "transfer_dynamic_rate": 0.57,
+   "eval_ops_total": 46984.4
+  }
+ },
+ "compute_efficiency": {
+  "ADAPTIVE": {
+   "solve_rate": 0.758333,
+   "eval_ops": 26628.5,
+   "capability_per_1k_ops": 0.028478
+  },
+  "HUMAN": {
+   "solve_rate": 0.81,
+   "eval_ops": 9396.5,
+   "capability_per_1k_ops": 0.086202
+  },
+  "FROZEN_3X": {
+   "solve_rate": 0.696667,
+   "eval_ops": 26997.5,
+   "capability_per_1k_ops": 0.025805
+  }
+ },
+ "compute_matched_contrast": {
+  "contrast": "ADAPTIVE - FROZEN_3X",
+  "effect": 0.061667,
+  "p_two_sided": 0.00017779,
+  "p_holm": 0.00142232,
+  "compute_ratio": 1.0138573333082974
+ },
+ "verdict": "NO_ADAPTIVE_GAIN_OVER_HUMAN; ADAPTIVE beats the compute-matched frozen control but is less efficient than the human procedure."
+}

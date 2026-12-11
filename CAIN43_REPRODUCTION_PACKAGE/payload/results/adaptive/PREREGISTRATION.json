@@ -1,0 +1,173 @@
+{
+ "schema": "cain42.cain43.adaptive.preregistration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "experiment_id": "CAIN43-AD-2026-12-11",
+ "frozen_at": "2026-12-11T19:50:07Z",
+ "question": "Does an adaptive portfolio selector acquire more capability per unit of compute than the human-designed meta-improver and the compute-matched frozen predecessor?",
+ "prior_evidence": [
+  "CAIN-42 second-order +0.0467 < 0.05 SESOI",
+  "HUMAN_DESIGNED_META 0.8300 vs FULL 0.7433",
+  "FROZEN_4X 0.7250 ties FULL"
+ ],
+ "arms": {
+  "ADAPTIVE": {
+   "engine_arm": "FULL_RECURSIVE_META",
+   "budget_multiplier": 1,
+   "generations": 10,
+   "mode": "adaptive"
+  },
+  "FULL": {
+   "engine_arm": "FULL_RECURSIVE_META",
+   "budget_multiplier": 1,
+   "generations": 10,
+   "mode": "baseline"
+  },
+  "HUMAN": {
+   "engine_arm": "HUMAN_DESIGNED_META",
+   "budget_multiplier": 3,
+   "generations": 10,
+   "mode": "baseline"
+  },
+  "FROZEN_3X": {
+   "engine_arm": "FROZEN_META",
+   "budget_multiplier": 3,
+   "generations": 10,
+   "mode": "baseline"
+  },
+  "FROZEN_4X": {
+   "engine_arm": "FROZEN_META",
+   "budget_multiplier": 4,
+   "generations": 10,
+   "mode": "baseline"
+  },
+  "VERIFIED_MEMORY": {
+   "engine_arm": "FULL_RECURSIVE_META",
+   "budget_multiplier": 1,
+   "generations": 10,
+   "mode": "verified"
+  },
+  "NO_MEMORY": {
+   "engine_arm": "NO_FAILURE_MEMORY",
+   "budget_multiplier": 3,
+   "generations": 10,
+   "mode": "baseline"
+  },
+  "NO_DIAGNOSIS": {
+   "engine_arm": "NO_FAILURE_DIAGNOSIS",
+   "budget_multiplier": 3,
+   "generations": 10,
+   "mode": "baseline"
+  },
+  "RANDOM": {
+   "engine_arm": "RANDOM_META_CHANGE",
+   "budget_multiplier": 3,
+   "generations": 10,
+   "mode": "baseline"
+  },
+  "SINGLE_GENERATION": {
+   "engine_arm": "FULL_RECURSIVE_META",
+   "budget_multiplier": 10,
+   "generations": 1,
+   "mode": "baseline"
+  },
+  "COMPUTE_MATCHED": {
+   "engine_arm": "COMPUTE_MATCHED_NONRECURSIVE",
+   "budget_multiplier": 2,
+   "generations": 10,
+   "mode": "baseline"
+  }
+ },
+ "primary": {
+  "id": "AD-1",
+  "treatment": "ADAPTIVE",
+  "control": "HUMAN",
+  "control_note": "The human-designed meta-improver is the strongest baseline. It uses fewer actual eval_ops, so a loss is a strong negative; an adaptive win must exceed the SESOI despite the adaptive arm using at least as much compute.",
+  "metric": "final_all_solve_rate",
+  "test": "paired t, one-sided",
+  "sesoi": 0.05,
+  "alpha": 0.05
+ },
+ "secondary": [
+  {
+   "id": "S1",
+   "control": "HUMAN"
+  },
+  {
+   "id": "S2",
+   "control": "FULL"
+  },
+  {
+   "id": "S3",
+   "control": "FROZEN_3X"
+  },
+  {
+   "id": "S4",
+   "control": "FROZEN_4X"
+  },
+  {
+   "id": "S5",
+   "control": "VERIFIED_MEMORY"
+  },
+  {
+   "id": "S6",
+   "control": "NO_MEMORY"
+  },
+  {
+   "id": "S7",
+   "control": "NO_DIAGNOSIS"
+  },
+  {
+   "id": "S8",
+   "control": "RANDOM"
+  },
+  {
+   "id": "S9",
+   "control": "SINGLE_GENERATION"
+  },
+  {
+   "id": "S10",
+   "control": "COMPUTE_MATCHED"
+  }
+ ],
+ "seeds": [
+  200339,
+  213103,
+  203725,
+  216367,
+  207660,
+  205920,
+  275786,
+  270086,
+  216626,
+  288977,
+  211282,
+  266085,
+  235858,
+  233460,
+  205331,
+  287459,
+  250580,
+  267499,
+  246759,
+  239646
+ ],
+ "n_seeds": 20,
+ "drand": {
+  "round": 6719586,
+  "randomness": "3e537a9f431c25ee48408b6acb4b4ede18b510d2cbcefeaeee7e6d7dd1f90384",
+  "signature": "852afe60efca55f5262b1a2a625b40f6aa41aa908437b113e38c82a845e3be1274ede7d59f2147c128978c27e8c591da0184f76ce41091ca0ec9f751c69966a619db2776c150ac813711cc273cce9ca966dcaf5838e6d5a6ea4636246fa7ce30",
+  "previous_signature": "a4c32c69220f92c5b01dd90ef9f9e80ceafaa715f508563273b0950855aa6698ee20667fc90827c88fcbef2e4c6ad29f0a749a4342f45700f515cda70c7700db83adc2dfdc88dbdb305488fc142011e69f31e8f8a9008bbd3992b2883b224dfc"
+ },
+ "seed_derivation": "SHA256(drand_randomness||counter)[:4] mod 90000 + 200000",
+ "compute_rule": "all probe ops charged to the arm; no control receives less nominal budget than ADAPTIVE; actual ops reported",
+ "stopping_rule": "exactly one run; no optional stopping",
+ "exclusion_rule": "none",
+ "null_rule": "mean diff < SESOI or one-sided p>=alpha -> NO_ADAPTIVE_GAIN",
+ "engine_sha256": {
+  "cain/ksr81r/engine.py": "662e47251bbc8988cb04d7056ba22ec414633a2c00fac4874d532efd5a6c3113",
+  "cain/ksr81r/meta.py": "a4c2b4ef3b64c07977ed68863ad66526555f256a3c66c4839eeb5499af644522",
+  "cain/ksr81r/diagnosis.py": "5062323edd20850a1ce50f4162ac4b8e0a77da5d4416f6fc65ecbb8686477179",
+  "cain/ksr81r/micro_ir.py": "f370e65275bd5c8516fc0c433ef584a4ed846ed2954c132857c8fecdc2e3efa0",
+  "cain/ksr81r/domains.py": "043b0ac2ff78c022bb8c986414aa1d4ec28503b56e84a4f5d4cb88abe8f71d35"
+ }
+}

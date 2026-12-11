@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.cain43.factorial.results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "seeds": 20,
+ "arms": {
+  "FULL_3X": {
+   "solve_rate": 0.811667,
+   "eval_ops": 50775.4,
+   "false_positives": 0
+  },
+  "NO_MEMORY_3X": {
+   "solve_rate": 0.793333,
+   "eval_ops": 48588.3,
+   "false_positives": 0
+  },
+  "NO_DIAGNOSIS_3X": {
+   "solve_rate": 0.788333,
+   "eval_ops": 59976.2,
+   "false_positives": 0
+  },
+  "NO_DIAG_MEMORY_3X": {
+   "solve_rate": 0.785,
+   "eval_ops": 58317.5,
+   "false_positives": 0
+  },
+  "VERIFIED_MEMORY_3X": {
+   "solve_rate": 0.813333,
+   "eval_ops": 51375.7,
+   "false_positives": 0
+  }
+ },
+ "contrasts": {
+  "memory_effect_FULL_minus_NO_MEMORY": {
+   "n": 20,
+   "mean": 0.018333,
+   "sd": 0.066205,
+   "p_two_sided": 0.21555962
+  },
+  "diagnosis_effect_FULL_minus_NO_DIAGNOSIS": {
+   "n": 20,
+   "mean": 0.023333,
+   "sd": 0.057328,
+   "p_two_sided": 0.06872691
+  },
+  "verified_memory_minus_FULL": {
+   "n": 20,
+   "mean": 0.001667,
+   "sd": 0.007454,
+   "p_two_sided": 0.31731051
+  },
+  "interaction": {
+   "n": 20,
+   "mean": 0.015,
+   "sd": 0.095191,
+   "p_two_sided": 0.48099266
+  }
+ },
+ "decision": {
+  "memory_earns_place": false,
+  "diagnosis_earns_place": false,
+  "verified_filter_improves": false,
+  "sesoi": 0.05,
+  "note": "A negative memory effect means removing memory improves performance; the memory does not earn its place. The NO_DIAGNOSIS cell in the historical engine also removes memory; the NO_DIAG_MEMORY cell adds it back without diagnosis, which separates the two factors."
+ }
+}

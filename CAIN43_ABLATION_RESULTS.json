@@ -1,0 +1,158 @@
+{
+ "schema": "cain42.cain43.ablation_results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "adaptive_vs_full": {
+  "n": 20,
+  "mean": 0.003333,
+  "sd": 0.049441,
+  "se": 0.011055,
+  "t": 0.3015,
+  "p_two_sided": 0.7630246,
+  "p_one_sided": 0.3815123,
+  "ci95": [
+   -0.019806,
+   0.026472
+  ],
+  "id": "S2",
+  "control": "FULL",
+  "p_holm": 1
+ },
+ "adaptive_vs_no_memory": {
+  "n": 20,
+  "mean": -0.035,
+  "sd": 0.046485,
+  "se": 0.010394,
+  "t": -3.3672,
+  "p_two_sided": 0.00075925,
+  "p_one_sided": 0.99962038,
+  "ci95": [
+   -0.056755,
+   -0.013245
+  ],
+  "id": "S6",
+  "control": "NO_MEMORY",
+  "p_holm": 0.00531475
+ },
+ "adaptive_vs_no_diagnosis": {
+  "n": 20,
+  "mean": -0.03,
+  "sd": 0.061082,
+  "se": 0.013658,
+  "t": -2.1965,
+  "p_two_sided": 0.02805879,
+  "p_one_sided": 0.9859706,
+  "ci95": [
+   -0.058587,
+   -0.001413
+  ],
+  "id": "S7",
+  "control": "NO_DIAGNOSIS",
+  "p_holm": 0.11223516
+ },
+ "memory_factorial": {
+  "schema": "cain42.cain43.factorial.results.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "seeds": 20,
+  "arms": {
+   "FULL_3X": {
+    "solve_rate": 0.811667,
+    "eval_ops": 50775.4,
+    "false_positives": 0
+   },
+   "NO_MEMORY_3X": {
+    "solve_rate": 0.793333,
+    "eval_ops": 48588.3,
+    "false_positives": 0
+   },
+   "NO_DIAGNOSIS_3X": {
+    "solve_rate": 0.788333,
+    "eval_ops": 59976.2,
+    "false_positives": 0
+   },
+   "NO_DIAG_MEMORY_3X": {
+    "solve_rate": 0.785,
+    "eval_ops": 58317.5,
+    "false_positives": 0
+   },
+   "VERIFIED_MEMORY_3X": {
+    "solve_rate": 0.813333,
+    "eval_ops": 51375.7,
+    "false_positives": 0
+   }
+  },
+  "contrasts": {
+   "memory_effect_FULL_minus_NO_MEMORY": {
+    "n": 20,
+    "mean": 0.018333,
+    "sd": 0.066205,
+    "p_two_sided": 0.21555962
+   },
+   "diagnosis_effect_FULL_minus_NO_DIAGNOSIS": {
+    "n": 20,
+    "mean": 0.023333,
+    "sd": 0.057328,
+    "p_two_sided": 0.06872691
+   },
+   "verified_memory_minus_FULL": {
+    "n": 20,
+    "mean": 0.001667,
+    "sd": 0.007454,
+    "p_two_sided": 0.31731051
+   },
+   "interaction": {
+    "n": 20,
+    "mean": 0.015,
+    "sd": 0.095191,
+    "p_two_sided": 0.48099266
+   }
+  },
+  "decision": {
+   "memory_earns_place": false,
+   "diagnosis_earns_place": false,
+   "verified_filter_improves": false,
+   "sesoi": 0.05,
+   "note": "A negative memory effect means removing memory improves performance; the memory does not earn its place. The NO_DIAGNOSIS cell in the historical engine also removes memory; the NO_DIAG_MEMORY cell adds it back without diagnosis, which separates the two factors."
+  }
+ },
+ "levels": {
+  "L1_discover": {
+   "contrast": "ADAPTIVE - COMPUTE_MATCHED",
+   "effect": 0.231666,
+   "pass": true,
+   "note": "first-order capability vs pooled nonrecursive learner"
+  },
+  "L2_inherit": {
+   "contrast": "ADAPTIVE - NO_MEMORY",
+   "effect": -0.035,
+   "pass": false,
+   "note": "negative means removing memory is better; inheritance not demonstrated"
+  },
+  "L3_improve_improver": {
+   "contrast": "ADAPTIVE - HUMAN",
+   "effect": -0.051667,
+   "ci95": [
+    -0.075122,
+    -0.028212
+   ],
+   "p_one_sided": 0.99999799,
+   "pass": false,
+   "note": "the adaptive improver does not beat the human-designed improver"
+  },
+  "L4_compound": {
+   "contrast": "ADAPTIVE - SINGLE_GENERATION",
+   "effect": 0.025,
+   "p_two_sided": 0.01447704,
+   "p_holm": 0.08686224,
+   "pass": false,
+   "note": "no compounding beyond a single generation at greater budget"
+  }
+ },
+ "verdict": {
+  "L1": "PASS",
+  "L2": "FAIL",
+  "L3": "FAIL",
+  "L4": "FAIL",
+  "overall_second_order": "NOT ESTABLISHED"
+ },
+ "note": "No ablation shows that memory, diagnosis or the adaptive step earns its place by the 0.05 SESOI."
+}

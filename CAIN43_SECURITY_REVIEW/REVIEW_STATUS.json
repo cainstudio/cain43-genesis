@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.cain43.security_review.v1",
+ "reviewed_at": "2026-12-11T20:00:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verifier": "Fail-Closed Verifier V2 (prototype)",
+ "internal_tests": {
+  "adversarial_cases": "31/31",
+  "mutation_fuzz": "720 mutations, 0 unexpected ALLOWs",
+  "t6_forgery": "DENY",
+  "real_rfc3161_provenance": "ALLOW",
+  "scientific_without_replication": "DENY"
+ },
+ "external_review": {
+  "status": "BLOCKED",
+  "reason": "no unaffiliated security reviewer engaged"
+ },
+ "deployment": {
+  "status": "NOT AUTHORIZED",
+  "reason": "migration, external trust root witness and rollback plan not reviewed"
+ },
+ "known_residual_risks": [
+  "insider with publisher key can sign a false record",
+  "production trust root not externally witnessed",
+  "legacy bundles lack V2 structures",
+  "no independent security test harness run by a third party"
+ ],
+ "verdict": "PARTIAL \u2014 internal fail-closed tests pass; external review and deployment remain blocked."
+}

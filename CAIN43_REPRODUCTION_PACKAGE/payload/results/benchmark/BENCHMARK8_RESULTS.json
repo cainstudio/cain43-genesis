@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.cain43.cross_domain.v1",
+ "seed": 20261211,
+ "tasks_per_domain": 12,
+ "domains": [
+  "formal_math",
+  "algorithm_design",
+  "software_debugging",
+  "constraint_solving",
+  "causal_reasoning",
+  "program_synthesis",
+  "planning",
+  "distributed_systems"
+ ],
+ "summary": {
+  "formal_math": {
+   "n": 12,
+   "solver_accuracy": 1.0,
+   "random_accuracy": 0.0
+  },
+  "algorithm_design": {
+   "n": 12,
+   "solver_accuracy": 1.0,
+   "random_accuracy": 0.0
+  },
+  "software_debugging": {
+   "n": 12,
+   "solver_accuracy": 1.0,
+   "random_accuracy": 0.25
+  },
+  "constraint_solving": {
+   "n": 12,
+   "solver_accuracy": 1.0,
+   "random_accuracy": 0.333
+  },
+  "causal_reasoning": {
+   "n": 12,
+   "solver_accuracy": 0.583,
+   "random_accuracy": 0.667
+  },
+  "program_synthesis": {
+   "n": 12,
+   "solver_accuracy": 1.0,
+   "random_accuracy": 0.25
+  },
+  "planning": {
+   "n": 12,
+   "solver_accuracy": 0.75,
+   "random_accuracy": 0.0
+  },
+  "distributed_systems": {
+   "n": 12,
+   "solver_accuracy": 1.0,
+   "random_accuracy": 0.583
+  }
+ },
+ "cain43_status": "NOT TESTED \u2014 CAIN-43 is not a general solver for these domains",
+ "note": "A benchmark existing is not evidence CAIN passed it. Only executed evaluations count."
+}

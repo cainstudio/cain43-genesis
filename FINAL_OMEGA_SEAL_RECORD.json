@@ -1,0 +1,28 @@
+{
+ "schema": "cain42.cain43.local_seal.v1",
+ "seal_label": "LOCAL-CAIN43-SEAL-2026-12-11",
+ "not_an_omega_seal": true,
+ "official_omega_seal": null,
+ "verdict": "ALLOWED",
+ "authorizes": false,
+ "authorizes_note": "artifact integrity only; does not authorize a scientific claim",
+ "payload": {
+  "package": "CAIN43_GENESIS_2026-12-11",
+  "merkle_root": "c9e3a421bdc8643f1aab24e21e30ad00ed7e455602f60f30ada9d57e51c81aab",
+  "file_count": 123,
+  "total_bytes": 1926333,
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "scope": "artifact integrity of this CAIN-43 package only",
+  "not_an_omega_seal": true,
+  "gate_summary": {
+   "PASS": 4,
+   "PARTIAL": 5,
+   "FAIL": 5,
+   "BLOCKED": 1,
+   "NOT TESTED": 0
+  }
+ },
+ "signature_b64": "sI6qhVEUALAyNprgQ8WcyYS4tdApDXQ1pUKqgT7x9lyV/DfCza7kjiaPMTYT6a/cwmibMFz5YCMZhuEcNIxSBw==",
+ "public_key_b64": "FbpQbSnezuwCgtrnHZd2hYQtfElyLXTI3uGqaVEBsO0=",
+ "key_id": "cain43/2026-12-11"
+}

@@ -1,0 +1,105 @@
+{
+ "schema": "cain42.cain43.gate_results.v1",
+ "generated_at": "2026-12-11T20:20:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "gates": [
+  {
+   "gate": "A",
+   "name": "Historical preservation",
+   "status": "PASS",
+   "evidence": "CAIN-42 baseline and records unchanged; new work in CAIN43_GENESIS"
+  },
+  {
+   "gate": "B",
+   "name": "Evidence reconciliation / diagnosis",
+   "status": "PARTIAL",
+   "evidence": "CAIN-42 conflicts inherited; new CAIN-43 results reconciled; some historical conflicts remain"
+  },
+  {
+   "gate": "C",
+   "name": "Security",
+   "status": "PARTIAL",
+   "evidence": "V2 31/31 + 720 fuzz; no external review; not deployed"
+  },
+  {
+   "gate": "D",
+   "name": "Reliability",
+   "status": "PARTIAL",
+   "evidence": "CAIN-42 fresh-seed reliability passes; not re-tested in CAIN-43"
+  },
+  {
+   "gate": "E",
+   "name": "Fair experimental controls",
+   "status": "PASS",
+   "evidence": "compute ledger, library kept, human primary, 20 seeds"
+  },
+  {
+   "gate": "F",
+   "name": "Second-order RSI",
+   "status": "FAIL",
+   "evidence": "ADAPTIVE - HUMAN -0.0517; L2-L4 fail"
+  },
+  {
+   "gate": "G",
+   "name": "Cross-domain transfer",
+   "status": "FAIL",
+   "evidence": "causal 0.583 < random; planning 0.75; CAIN not tested"
+  },
+  {
+   "gate": "H",
+   "name": "Independent replication",
+   "status": "BLOCKED",
+   "evidence": "no unaffiliated team"
+  },
+  {
+   "gate": "I",
+   "name": "Public consistency",
+   "status": "PASS",
+   "evidence": "to be verified after publication"
+  },
+  {
+   "gate": "J",
+   "name": "Governed execution",
+   "status": "PARTIAL",
+   "evidence": "fail-closed policy tested; not deployed"
+  },
+  {
+   "gate": "K",
+   "name": "Architecture implemented",
+   "status": "PASS",
+   "evidence": "20/20 deliverables"
+  },
+  {
+   "gate": "L",
+   "name": "Improvement over CAIN-42",
+   "status": "FAIL",
+   "evidence": "ADAPTIVE +0.015 vs CAIN-42 FULL, below SESOI"
+  },
+  {
+   "gate": "M",
+   "name": "Beats human-designed baseline",
+   "status": "FAIL",
+   "evidence": "-0.0517, p~4e-6"
+  },
+  {
+   "gate": "N",
+   "name": "Memory benefit under equal compute",
+   "status": "FAIL",
+   "evidence": "+0.0183 < 0.05"
+  },
+  {
+   "gate": "O",
+   "name": "Useful reusable inventions",
+   "status": "PARTIAL",
+   "evidence": "3 validated; transfer 9/26"
+  }
+ ],
+ "summary": {
+  "PASS": 4,
+  "PARTIAL": 5,
+  "FAIL": 5,
+  "BLOCKED": 1,
+  "NOT TESTED": 0
+ },
+ "note": "No gate is upgraded. Scientific, engineering and security outcomes are reported separately."
+}

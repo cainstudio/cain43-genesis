@@ -1,0 +1,18 @@
+{
+ "schema": "cain42.cain43.reproduction_expected.v1",
+ "command": "python3 run_reproduction.py",
+ "expected": {
+  "overall": "MATCH",
+  "adaptive_primary": -0.051667,
+  "adaptive_vs_frozen": 0.061667,
+  "memory_effect": 0.018333,
+  "diagnosis_effect": 0.023333,
+  "invention_guided": 3,
+  "invention_random": 1,
+  "experimental_tests": "8/8",
+  "memory_tests": "8/8",
+  "benchmark_domains": 8,
+  "levels": {"L1": "PASS", "L2": "FAIL", "L3": "FAIL", "L4": "FAIL"}
+ },
+ "note": "A FAIL is as publishable as a PASS."
+}

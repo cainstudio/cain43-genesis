@@ -1,0 +1,86 @@
+{
+ "schema": "cain42.cain43.transfer_results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "adaptive_transfer": {
+  "adaptive_minus_human": {
+   "n": 20,
+   "mean": -0.09,
+   "sd": 0.078807,
+   "p_two_sided": 3.3e-07,
+   "ci95": [
+    -0.126882,
+    -0.053118
+   ]
+  },
+  "arms": {
+   "ADAPTIVE": 0.615,
+   "FULL": 0.59,
+   "HUMAN": 0.705,
+   "FROZEN_3X": 0.53,
+   "FROZEN_4X": 0.575,
+   "VERIFIED_MEMORY": 0.59,
+   "NO_MEMORY": 0.685,
+   "NO_DIAGNOSIS": 0.665,
+   "RANDOM": 0.6,
+   "SINGLE_GENERATION": 0.66,
+   "COMPUTE_MATCHED": 0.57
+  }
+ },
+ "benchmark": {
+  "formal_math": {
+   "n": 12,
+   "solver_accuracy": 1.0,
+   "random_accuracy": 0.0
+  },
+  "algorithm_design": {
+   "n": 12,
+   "solver_accuracy": 1.0,
+   "random_accuracy": 0.0
+  },
+  "software_debugging": {
+   "n": 12,
+   "solver_accuracy": 1.0,
+   "random_accuracy": 0.25
+  },
+  "constraint_solving": {
+   "n": 12,
+   "solver_accuracy": 1.0,
+   "random_accuracy": 0.333
+  },
+  "causal_reasoning": {
+   "n": 12,
+   "solver_accuracy": 0.583,
+   "random_accuracy": 0.667
+  },
+  "program_synthesis": {
+   "n": 12,
+   "solver_accuracy": 1.0,
+   "random_accuracy": 0.25
+  },
+  "planning": {
+   "n": 12,
+   "solver_accuracy": 0.75,
+   "random_accuracy": 0.0
+  },
+  "distributed_systems": {
+   "n": 12,
+   "solver_accuracy": 1.0,
+   "random_accuracy": 0.583
+  }
+ },
+ "invention_transfer": [
+  {
+   "family": "seq_sum",
+   "primitive": "compose_sum_filter",
+   "correct": 9,
+   "n": 26
+  },
+  {
+   "family": "filtered_sum",
+   "primitive": "compose_sum_filter",
+   "correct": 26,
+   "n": 26
+  }
+ ],
+ "verdict": "NO_GENERAL_TRANSFER: adaptive transfer loses to human; the invented composition is family-specific (26/26 on filtered_sum, 9/26 on seq_sum)."
+}

@@ -1,0 +1,128 @@
+{
+ "schema": "cain42.cain43.deliverables_index.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "deliverables": [
+  {
+   "n": 1,
+   "name": "Architecture",
+   "path": "CAIN43_ARCHITECTURE.md",
+   "exists": true
+  },
+  {
+   "n": 2,
+   "name": "Failure diagnosis",
+   "path": "CAIN42_FAILURE_DIAGNOSIS.md",
+   "exists": true
+  },
+  {
+   "n": 3,
+   "name": "Engine specifications",
+   "path": "CAIN43_ENGINE_SPECIFICATIONS.json",
+   "exists": true
+  },
+  {
+   "n": 4,
+   "name": "Adaptive discovery engine",
+   "path": "CAIN43_ADAPTIVE_DISCOVERY_ENGINE/",
+   "exists": true
+  },
+  {
+   "n": 5,
+   "name": "Evidence-weighted memory",
+   "path": "CAIN43_EVIDENCE_WEIGHTED_MEMORY/",
+   "exists": true
+  },
+  {
+   "n": 6,
+   "name": "Invention engine",
+   "path": "CAIN43_INVENTION_ENGINE/",
+   "exists": true
+  },
+  {
+   "n": 7,
+   "name": "Experimental engine",
+   "path": "CAIN43_EXPERIMENTAL_ENGINE/",
+   "exists": true
+  },
+  {
+   "n": 8,
+   "name": "Meta-improvement engine",
+   "path": "CAIN43_META_IMPROVEMENT_ENGINE/",
+   "exists": true
+  },
+  {
+   "n": 9,
+   "name": "Cross-domain benchmark",
+   "path": "CAIN43_CROSS_DOMAIN_BENCHMARK/",
+   "exists": true
+  },
+  {
+   "n": 10,
+   "name": "RSI preregistration",
+   "path": "CAIN43_RSI_PREREGISTRATION.md",
+   "exists": true
+  },
+  {
+   "n": 11,
+   "name": "Compute-matched results",
+   "path": "CAIN43_COMPUTE_MATCHED_RESULTS.json",
+   "exists": true
+  },
+  {
+   "n": 12,
+   "name": "Ablation results",
+   "path": "CAIN43_ABLATION_RESULTS.json",
+   "exists": true
+  },
+  {
+   "n": 13,
+   "name": "Transfer results",
+   "path": "CAIN43_TRANSFER_RESULTS.json",
+   "exists": true
+  },
+  {
+   "n": 14,
+   "name": "Security review",
+   "path": "CAIN43_SECURITY_REVIEW/",
+   "exists": true
+  },
+  {
+   "n": 15,
+   "name": "Reproduction package",
+   "path": "CAIN43_REPRODUCTION_PACKAGE/",
+   "exists": true
+  },
+  {
+   "n": 16,
+   "name": "Failure register",
+   "path": "CAIN43_FAILURE_REGISTER.json",
+   "exists": true
+  },
+  {
+   "n": 17,
+   "name": "Evidence registry",
+   "path": "CAIN43_EVIDENCE_REGISTRY.json",
+   "exists": true
+  },
+  {
+   "n": 18,
+   "name": "Verification report",
+   "path": "CAIN43_VERIFICATION_REPORT.md",
+   "exists": true
+  },
+  {
+   "n": 19,
+   "name": "Public disclosure",
+   "path": "CAIN43_PUBLIC_DISCLOSURE.md",
+   "exists": true
+  },
+  {
+   "n": 20,
+   "name": "Final research report",
+   "path": "CAIN43_FINAL_RESEARCH_REPORT.md",
+   "exists": true
+  }
+ ],
+ "count_present": 20,
+ "count_total": 20
+}

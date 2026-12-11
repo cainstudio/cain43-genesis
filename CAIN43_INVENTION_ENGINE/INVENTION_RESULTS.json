@@ -1,0 +1,133 @@
+{
+ "schema": "cain42.cain43.invention.results.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "guided": {
+  "seed": 20261211,
+  "random_baseline": false,
+  "library": [
+   "sum_scan",
+   "max_scan",
+   "filter_positive",
+   "compose_sum_filter",
+   "window_mean",
+   "count_positive"
+  ],
+  "log": [
+   {
+    "family": "seq_sum",
+    "event": "reused",
+    "primitive": "sum_scan"
+   },
+   {
+    "family": "seq_max",
+    "event": "reused",
+    "primitive": "max_scan"
+   },
+   {
+    "family": "filtered_sum",
+    "event": "invented",
+    "candidate": "compose_sum_filter",
+    "correct": "26/26",
+    "novel": true
+   },
+   {
+    "family": "window_mean",
+    "event": "invented",
+    "candidate": "window_mean",
+    "correct": "26/26",
+    "novel": true
+   },
+   {
+    "family": "count_positive",
+    "event": "invented",
+    "candidate": "count_positive",
+    "correct": "26/26",
+    "novel": true
+   }
+  ],
+  "transfer": [
+   {
+    "family": "seq_sum",
+    "primitive": "compose_sum_filter",
+    "correct": 9,
+    "n": 26
+   },
+   {
+    "family": "filtered_sum",
+    "primitive": "compose_sum_filter",
+    "correct": 26,
+    "n": 26
+   }
+  ],
+  "validated_inventions": 3,
+  "rejected": 0,
+  "reused": 2
+ },
+ "random_baseline": {
+  "seed": 20261211,
+  "random_baseline": true,
+  "library": [
+   "sum_scan",
+   "max_scan",
+   "filter_positive",
+   "compose_sum_filter"
+  ],
+  "log": [
+   {
+    "family": "seq_sum",
+    "event": "reused",
+    "primitive": "sum_scan"
+   },
+   {
+    "family": "seq_max",
+    "event": "reused",
+    "primitive": "max_scan"
+   },
+   {
+    "family": "filtered_sum",
+    "event": "invented",
+    "candidate": "compose_sum_filter",
+    "correct": "26/26",
+    "novel": true
+   },
+   {
+    "family": "window_mean",
+    "event": "rejected",
+    "candidate": "max_scan",
+    "correct": "6/26",
+    "novel": false
+   },
+   {
+    "family": "count_positive",
+    "event": "rejected",
+    "candidate": "sum_scan",
+    "correct": "3/26",
+    "novel": false
+   }
+  ],
+  "transfer": [
+   {
+    "family": "seq_sum",
+    "primitive": "compose_sum_filter",
+    "correct": 9,
+    "n": 26
+   },
+   {
+    "family": "filtered_sum",
+    "primitive": "compose_sum_filter",
+    "correct": 26,
+    "n": 26
+   }
+  ],
+  "validated_inventions": 1,
+  "rejected": 2,
+  "reused": 2
+ },
+ "comparison": {
+  "guided_validated": 3,
+  "random_validated": 1,
+  "guided_reused": 2,
+  "random_reused": 2
+ },
+ "note": "Deterministic constructed family. Not a general invention claim; not independent replication."
+}

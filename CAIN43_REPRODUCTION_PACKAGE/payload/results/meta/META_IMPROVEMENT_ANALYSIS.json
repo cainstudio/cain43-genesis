@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.cain43.meta_improvement.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "experiment": "CAIN43-AD-2026-12-11",
+ "n_seeds": 20,
+ "levels": {
+  "L1_discover": {
+   "contrast": "ADAPTIVE - COMPUTE_MATCHED",
+   "effect": 0.231666,
+   "pass": true,
+   "note": "first-order capability vs pooled nonrecursive learner"
+  },
+  "L2_inherit": {
+   "contrast": "ADAPTIVE - NO_MEMORY",
+   "effect": -0.035,
+   "pass": false,
+   "note": "negative means removing memory is better; inheritance not demonstrated"
+  },
+  "L3_improve_improver": {
+   "contrast": "ADAPTIVE - HUMAN",
+   "effect": -0.051667,
+   "ci95": [
+    -0.075122,
+    -0.028212
+   ],
+   "p_one_sided": 0.99999799,
+   "pass": false,
+   "note": "the adaptive improver does not beat the human-designed improver"
+  },
+  "L4_compound": {
+   "contrast": "ADAPTIVE - SINGLE_GENERATION",
+   "effect": 0.025,
+   "p_two_sided": 0.01447704,
+   "p_holm": 0.08686224,
+   "pass": false,
+   "note": "no compounding beyond a single generation at greater budget"
+  }
+ },
+ "primary": {
+  "n": 20,
+  "mean": -0.051667,
+  "sd": 0.050117,
+  "se": 0.011206,
+  "t": -4.6104,
+  "p_two_sided": 4.02e-06,
+  "p_one_sided": 0.99999799,
+  "ci95": [
+   -0.075122,
+   -0.028212
+  ],
+  "contrast": "ADAPTIVE - HUMAN",
+  "sesoi": 0.05,
+  "ratios": {
+   "HUMAN": 0.3528738006271476,
+   "FROZEN_3X": 1.0138573333082974,
+   "FROZEN_4X": 1.1915804495183733,
+   "COMPUTE_MATCHED": 1.7644403552584638
+  },
+  "compute_ratio": 0.3528738006271476,
+  "control": "HUMAN",
+  "compute_note": "HUMAN uses fewer actual eval_ops; adaptive must exceed it by the SESOI to claim a gain.",
+  "verdict": "NO_ADAPTIVE_GAIN_OVER_HUMAN"
+ },
+ "verdict": {
+  "L1": "PASS",
+  "L2": "FAIL",
+  "L3": "FAIL",
+  "L4": "FAIL",
+  "overall_second_order": "NOT ESTABLISHED"
+ },
+ "note": "Level 1 is first-order. Levels 2-4 are the recursive claim and do not pass."
+}

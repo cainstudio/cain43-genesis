@@ -1,0 +1,150 @@
+{
+ "schema": "cain42.cain43.evidence_registry.v1",
+ "generated_at": "2026-12-11T20:10:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "experiments": [
+  "CAIN43-AD-2026-12-11",
+  "CAIN43-MEM-FACTORIAL-2026-12-11",
+  "CAIN43-INV-2026-12-11",
+  "CAIN43-BENCH8-2026-12-11"
+ ],
+ "claims": [
+  {
+   "id": "C43-01",
+   "claim": "Adaptive portfolio selector beats the human-designed meta-improver",
+   "classification": "FAILED",
+   "value": -0.051667,
+   "ci95": [
+    -0.075122,
+    -0.028212
+   ],
+   "p_one_sided": 0.99999799,
+   "evidence": "CAIN43_ADAPTIVE_DISCOVERY_ENGINE/artifacts/RESULTS.json",
+   "limitation": "same-team 20 seeds; human uses less compute"
+  },
+  {
+   "id": "C43-02",
+   "claim": "Adaptive step improves on the original FULL recursive arm",
+   "classification": "NOT ESTABLISHED",
+   "value": 0.003333,
+   "p": 0.7630246,
+   "evidence": "same",
+   "limitation": "null"
+  },
+  {
+   "id": "C43-03",
+   "claim": "Adaptive beats the compute-matched frozen predecessor",
+   "classification": "SUPPORTED PRELIMINARY FINDING",
+   "value": 0.061667,
+   "p_holm": 0.00142232,
+   "evidence": "same",
+   "limitation": "first-order only; human still better"
+  },
+  {
+   "id": "C43-04",
+   "claim": "Memory earns its place under equal compute",
+   "classification": "FAILED",
+   "value": 0.018333,
+   "p": 0.21555962,
+   "evidence": "CAIN43_EVIDENCE_WEIGHTED_MEMORY/artifacts/FACTORIAL_RESULTS.json",
+   "limitation": "effect below 0.05 SESOI"
+  },
+  {
+   "id": "C43-05",
+   "claim": "Diagnosis earns its place under equal compute",
+   "classification": "FAILED",
+   "value": 0.023333,
+   "p": 0.06872691,
+   "evidence": "same",
+   "limitation": "effect below 0.05 SESOI"
+  },
+  {
+   "id": "C43-06",
+   "claim": "Verified-only memory improves over unfiltered memory",
+   "classification": "NOT ESTABLISHED",
+   "value": 0.001667,
+   "p": 0.31731051,
+   "evidence": "same",
+   "limitation": "neutral"
+  },
+  {
+   "id": "C43-07",
+   "claim": "Level 1 discovery",
+   "classification": "SUPPORTED PRELIMINARY FINDING",
+   "value": 0.231666,
+   "evidence": "CAIN43_META_IMPROVEMENT_ENGINE/META_IMPROVEMENT_ANALYSIS.json",
+   "limitation": "first-order; constructed substrate"
+  },
+  {
+   "id": "C43-08",
+   "claim": "Level 2 inheritance",
+   "classification": "FAILED",
+   "value": -0.035,
+   "evidence": "same",
+   "limitation": "removing memory is better"
+  },
+  {
+   "id": "C43-09",
+   "claim": "Level 3 improve the improver",
+   "classification": "FAILED",
+   "value": -0.051667,
+   "evidence": "same",
+   "limitation": "human better"
+  },
+  {
+   "id": "C43-10",
+   "claim": "Level 4 compound",
+   "classification": "FAILED",
+   "value": 0.025,
+   "p_holm": 0.08686224,
+   "evidence": "same",
+   "limitation": "not Holm significant"
+  },
+  {
+   "id": "C43-11",
+   "claim": "Invention pipeline produces reusable primitives",
+   "classification": "PARTIAL",
+   "value": "3 validated, 2 reused",
+   "evidence": "CAIN43_INVENTION_ENGINE/INVENTION_RESULTS.json",
+   "limitation": "composition transfers 9/26 outside its family"
+  },
+  {
+   "id": "C43-12",
+   "claim": "Cross-domain transfer",
+   "classification": "FAILED",
+   "value": "causal 0.583 < random 0.667; planning 0.75",
+   "evidence": "CAIN43_CROSS_DOMAIN_BENCHMARK/BENCHMARK8_RESULTS.json",
+   "limitation": "CAIN-43 not tested; domain solvers only"
+  },
+  {
+   "id": "C43-13",
+   "claim": "Fail-closed verifier rejects forgery",
+   "classification": "SUPPORTED PRELIMINARY FINDING",
+   "value": "31/31 attacks, 720 fuzz mutations, 0 unexpected ALLOW",
+   "evidence": "CAIN43_SECURITY_REVIEW/REVIEW_STATUS.json",
+   "limitation": "self-test; no external review; not deployed"
+  },
+  {
+   "id": "C43-14",
+   "claim": "Independent replication",
+   "classification": "BLOCKED",
+   "value": 0,
+   "evidence": "CAIN43_REPRODUCTION_PACKAGE",
+   "limitation": "no unaffiliated team"
+  }
+ ],
+ "classification_taxonomy": [
+  "VERIFIED ARTIFACT INTEGRITY",
+  "SUCCESSFUL FRESH REPRODUCTION",
+  "INDEPENDENT OFFLINE REANALYSIS",
+  "INDEPENDENT LIVE-ENGINE REPRODUCTION",
+  "INDEPENDENT SCIENTIFIC REPLICATION",
+  "SUPPORTED PRELIMINARY FINDING",
+  "NOT ESTABLISHED",
+  "FAILED",
+  "BLOCKED",
+  "UNVERIFIED"
+ ],
+ "independent_replications": 0,
+ "live_engine_reproductions": 0
+}

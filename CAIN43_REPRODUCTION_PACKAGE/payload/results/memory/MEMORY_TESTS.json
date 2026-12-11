@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.cain43.memory.tests.v1",
+ "tests": 8,
+ "passed": 8,
+ "failed": 0,
+ "results": [
+  {
+   "id": "M1",
+   "name": "verified knowledge authoritative",
+   "pass": true,
+   "detail": "A"
+  },
+  {
+   "id": "M2",
+   "name": "provisional is not authoritative",
+   "pass": true,
+   "detail": "C"
+  },
+  {
+   "id": "M3",
+   "name": "verified failure authoritative for avoidance",
+   "pass": true,
+   "detail": "B"
+  },
+  {
+   "id": "M4",
+   "name": "one-family transfer not authoritative",
+   "pass": true,
+   "detail": [
+    "seq",
+    "graph"
+   ]
+  },
+  {
+   "id": "M5",
+   "name": "two-family transfer authoritative",
+   "pass": true,
+   "detail": [
+    "seq",
+    "graph"
+   ]
+  },
+  {
+   "id": "M6",
+   "name": "evidence mismatch rejected",
+   "pass": true,
+   "detail": "evidence mismatch"
+  },
+  {
+   "id": "M7",
+   "name": "retired inert",
+   "pass": true,
+   "detail": "E"
+  },
+  {
+   "id": "M8",
+   "name": "expired not authoritative",
+   "pass": true,
+   "detail": "2020-01-01T00:00:00Z"
+  }
+ ]
+}

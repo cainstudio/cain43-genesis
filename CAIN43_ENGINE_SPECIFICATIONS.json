@@ -1,0 +1,169 @@
+{
+ "schema": "cain42.cain43.engine_specifications.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "architecture": "CAIN43_GENESIS_2026-12-11",
+ "engines": [
+  {
+   "id": "E1",
+   "name": "Discovery Engine",
+   "implementation": "CAIN43_ADAPTIVE_DISCOVERY_ENGINE/adaptive.py",
+   "inputs": [
+    "task stream",
+    "failure records",
+    "current library",
+    "compute budget",
+    "probe tasks"
+   ],
+   "outputs": [
+    "ranked opportunities",
+    "falsifiable hypothesis",
+    "expected gain",
+    "success probability",
+    "cost",
+    "generalization estimate",
+    "risk"
+   ],
+   "ablation": "replace portfolio selector with frozen/default procedure; keep compute budget",
+   "metrics": [
+    "final_all_solve_rate",
+    "eval_ops_total",
+    "capability per 1k eval_ops",
+    "false positives",
+    "transfer_dynamic_rate"
+   ],
+   "self_certification": "forbidden; Experimental Engine evaluates it"
+  },
+  {
+   "id": "E2",
+   "name": "Invention Engine",
+   "implementation": "CAIN43_INVENTION_ENGINE/invention.py",
+   "inputs": [
+    "diagnosed limitation",
+    "primitive grammar",
+    "library",
+    "adversarial test budget"
+   ],
+   "outputs": [
+    "candidate primitive",
+    "explanation",
+    "predicted benefit",
+    "failure conditions",
+    "adversarial tests",
+    "accept/reject"
+   ],
+   "ablation": "disable diagnosis guidance or adversarial screening",
+   "metrics": [
+    "validated inventions",
+    "syntactic duplicates rejected",
+    "false positives",
+    "reuse rate",
+    "transfer rate"
+   ],
+   "self_certification": "forbidden"
+  },
+  {
+   "id": "E3",
+   "name": "Experimental Intelligence Engine",
+   "implementation": "CAIN43_EXPERIMENTAL_ENGINE/experimental.py",
+   "inputs": [
+    "candidate claim",
+    "raw rows",
+    "preregistered contrast",
+    "control definition",
+    "compute ledger"
+   ],
+   "outputs": [
+    "effect size",
+    "CI",
+    "p-value",
+    "decision class",
+    "compute-match status",
+    "false-positive check",
+    "negative result record"
+   ],
+   "ablation": "disable compute matching or adversarial controls",
+   "metrics": [
+    "decision accuracy",
+    "false breakthrough rate",
+    "compute-match rate",
+    "power"
+   ],
+   "self_certification": "forbidden; Meta-Improvement Engine audits it"
+  },
+  {
+   "id": "E4",
+   "name": "Knowledge Inheritance Engine",
+   "implementation": "CAIN43_EVIDENCE_WEIGHTED_MEMORY/memory.py",
+   "inputs": [
+    "verified success",
+    "verified failure",
+    "provisional hypothesis",
+    "transferred capability",
+    "retired mechanism"
+   ],
+   "outputs": [
+    "authoritative lesson",
+    "advisory hypothesis",
+    "retired record",
+    "provenance",
+    "version",
+    "confidence",
+    "expiry"
+   ],
+   "ablation": "memory off; diagnosis off; verified-only vs unfiltered",
+   "metrics": [
+    "solve rate",
+    "negative transfer rate",
+    "redundant memory rate",
+    "benefit under equal compute"
+   ],
+   "self_certification": "forbidden"
+  },
+  {
+   "id": "E5",
+   "name": "Meta-Improvement Engine",
+   "implementation": "CAIN43_META_IMPROVEMENT_ENGINE/meta.py",
+   "inputs": [
+    "logs of E1-E4",
+    "probe results",
+    "fair-control results"
+   ],
+   "outputs": [
+    "proposed strategy change",
+    "prediction",
+    "fair test",
+    "rollback condition",
+    "adopt/reject"
+   ],
+   "ablation": "freeze predecessor; random change; human-designed procedure",
+   "metrics": [
+    "Level 3 contrast",
+    "Level 4 contrast",
+    "compute efficiency",
+    "regression rate"
+   ],
+   "self_certification": "forbidden; independent verifier checks the record"
+  }
+ ],
+ "promotion_rules": [
+  "preregistered primary",
+  "effect >= SESOI",
+  "one-sided p < 0.05",
+  "control actual compute >= treatment",
+  "ablation confirms mechanism",
+  "no reliability regression",
+  "V2 fail-closed evidence",
+  "separate implementation",
+  "independent inspection"
+ ],
+ "security": {
+  "verifier": "CAIN-42 FAIL_CLOSED_VERIFIER_V2 (prototype)",
+  "external_review": "BLOCKED",
+  "deployment": "NOT DEPLOYED"
+ },
+ "scientific_status": {
+  "AGI": "NOT ESTABLISHED",
+  "RSI": "EXPERIMENTAL",
+  "LEVEL_E": "NOT ESTABLISHED"
+ }
+}

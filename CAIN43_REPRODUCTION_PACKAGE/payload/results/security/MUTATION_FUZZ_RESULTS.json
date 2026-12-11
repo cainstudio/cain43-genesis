@@ -1,0 +1,2533 @@
+{
+ "schema": "cain42.v2.mutation_fuzz.v1",
+ "generated_at": "2026-12-11T19:23:37Z",
+ "verifier": "/root/cain-studio-platform/CAIN42_SUPREME_REMEDIATION_2026-12-11/FAIL_CLOSED_VERIFIER_V2/verify_v2.py",
+ "verifier_sha256": "15b182935ab52908a3bbfc0de162cdbc4868f4743240475ad469fa58ee462001",
+ "summary": {
+  "random_mutations": 240,
+  "seed": 20261211,
+  "unexpected_allows": 0,
+  "rfc3161_cases": 9,
+  "rfc3161_passed": 9,
+  "rfc3161_blocked": false,
+  "residual_risk_scientific_mode": "DENY",
+  "strip_timestamps_all_denied": true,
+  "residual_risk_artifact_mode": "ALLOW",
+  "ok": true
+ },
+ "results": {
+  "random_mutations": [
+   {
+    "i": 0,
+    "mode": "artifact",
+    "mutation": "json_scalar:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 1,
+    "mode": "provenance",
+    "mutation": "json_delete:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 2,
+    "mode": "scientific",
+    "mutation": "delete_file:payload/replication_report.md",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 3,
+    "mode": "artifact",
+    "mutation": "dup_ws:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 4,
+    "mode": "provenance",
+    "mutation": "delete_file:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 5,
+    "mode": "scientific",
+    "mutation": "dup_ws:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 6,
+    "mode": "artifact",
+    "mutation": "delete_file:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 7,
+    "mode": "provenance",
+    "mutation": "truncate:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 8,
+    "mode": "scientific",
+    "mutation": "json_delete:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 9,
+    "mode": "artifact",
+    "mutation": "json_delete:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 10,
+    "mode": "provenance",
+    "mutation": "json_delete:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 11,
+    "mode": "scientific",
+    "mutation": "dup_ws:REPLICATION.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": true,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 12,
+    "mode": "artifact",
+    "mutation": "flip:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 13,
+    "mode": "provenance",
+    "mutation": "truncate:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 14,
+    "mode": "scientific",
+    "mutation": "truncate:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 15,
+    "mode": "artifact",
+    "mutation": "dup_ws:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 16,
+    "mode": "provenance",
+    "mutation": "json_scalar:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 17,
+    "mode": "scientific",
+    "mutation": "delete_file:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 18,
+    "mode": "artifact",
+    "mutation": "delete_file:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 19,
+    "mode": "provenance",
+    "mutation": "delete_file:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 20,
+    "mode": "scientific",
+    "mutation": "delete_file:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 21,
+    "mode": "artifact",
+    "mutation": "dup_ws:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 22,
+    "mode": "provenance",
+    "mutation": "add_file:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 23,
+    "mode": "scientific",
+    "mutation": "json_scalar:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 24,
+    "mode": "artifact",
+    "mutation": "json_delete:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 25,
+    "mode": "provenance",
+    "mutation": "flip:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 26,
+    "mode": "scientific",
+    "mutation": "flip:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 27,
+    "mode": "artifact",
+    "mutation": "delete_file:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 28,
+    "mode": "provenance",
+    "mutation": "delete_file:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 29,
+    "mode": "scientific",
+    "mutation": "dup_ws:payload/replication_report.md",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 30,
+    "mode": "artifact",
+    "mutation": "dup_ws:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": true,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 31,
+    "mode": "provenance",
+    "mutation": "delete_file:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 32,
+    "mode": "scientific",
+    "mutation": "flip:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 33,
+    "mode": "artifact",
+    "mutation": "json_delete:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 34,
+    "mode": "provenance",
+    "mutation": "delete_file:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 35,
+    "mode": "scientific",
+    "mutation": "truncate:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 36,
+    "mode": "artifact",
+    "mutation": "dup_ws:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": true,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 37,
+    "mode": "provenance",
+    "mutation": "json_scalar:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 38,
+    "mode": "scientific",
+    "mutation": "dup_ws:payload/replication_report.md",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 39,
+    "mode": "artifact",
+    "mutation": "flip:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 40,
+    "mode": "provenance",
+    "mutation": "add_file:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 41,
+    "mode": "scientific",
+    "mutation": "json_scalar:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 42,
+    "mode": "artifact",
+    "mutation": "flip:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 43,
+    "mode": "provenance",
+    "mutation": "add_file:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 44,
+    "mode": "scientific",
+    "mutation": "delete_file:REPLICATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 45,
+    "mode": "artifact",
+    "mutation": "truncate:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 46,
+    "mode": "provenance",
+    "mutation": "delete_file:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 47,
+    "mode": "scientific",
+    "mutation": "json_delete:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 48,
+    "mode": "artifact",
+    "mutation": "flip:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 49,
+    "mode": "provenance",
+    "mutation": "delete_file:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 50,
+    "mode": "scientific",
+    "mutation": "truncate:payload/replication_report.md",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 51,
+    "mode": "artifact",
+    "mutation": "dup_ws:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 52,
+    "mode": "provenance",
+    "mutation": "flip:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 53,
+    "mode": "scientific",
+    "mutation": "truncate:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 54,
+    "mode": "artifact",
+    "mutation": "json_delete:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 55,
+    "mode": "provenance",
+    "mutation": "json_scalar:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 56,
+    "mode": "scientific",
+    "mutation": "dup_ws:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 57,
+    "mode": "artifact",
+    "mutation": "flip:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 58,
+    "mode": "provenance",
+    "mutation": "truncate:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 59,
+    "mode": "scientific",
+    "mutation": "json_delete:REPLICATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 60,
+    "mode": "artifact",
+    "mutation": "json_scalar:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 61,
+    "mode": "provenance",
+    "mutation": "json_scalar:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 62,
+    "mode": "scientific",
+    "mutation": "delete_file:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 63,
+    "mode": "artifact",
+    "mutation": "json_scalar:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 64,
+    "mode": "provenance",
+    "mutation": "dup_ws:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 65,
+    "mode": "scientific",
+    "mutation": "truncate:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 66,
+    "mode": "artifact",
+    "mutation": "add_file:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 67,
+    "mode": "provenance",
+    "mutation": "json_scalar:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 68,
+    "mode": "scientific",
+    "mutation": "truncate:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 69,
+    "mode": "artifact",
+    "mutation": "truncate:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 70,
+    "mode": "provenance",
+    "mutation": "delete_file:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 71,
+    "mode": "scientific",
+    "mutation": "flip:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 72,
+    "mode": "artifact",
+    "mutation": "json_delete:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 73,
+    "mode": "provenance",
+    "mutation": "add_file:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 74,
+    "mode": "scientific",
+    "mutation": "dup_ws:payload/replication_report.md",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 75,
+    "mode": "artifact",
+    "mutation": "dup_ws:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 76,
+    "mode": "provenance",
+    "mutation": "dup_ws:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 77,
+    "mode": "scientific",
+    "mutation": "truncate:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 78,
+    "mode": "artifact",
+    "mutation": "add_file:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 79,
+    "mode": "provenance",
+    "mutation": "truncate:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 80,
+    "mode": "scientific",
+    "mutation": "truncate:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 81,
+    "mode": "artifact",
+    "mutation": "truncate:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 82,
+    "mode": "provenance",
+    "mutation": "truncate:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 83,
+    "mode": "scientific",
+    "mutation": "add_file:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 84,
+    "mode": "artifact",
+    "mutation": "flip:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 85,
+    "mode": "provenance",
+    "mutation": "json_scalar:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 86,
+    "mode": "scientific",
+    "mutation": "dup_ws:payload/replication_report.md",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 87,
+    "mode": "artifact",
+    "mutation": "delete_file:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": false,
+    "by_design": true,
+    "unexpected_allow": false
+   },
+   {
+    "i": 88,
+    "mode": "provenance",
+    "mutation": "dup_ws:SIGNATURES.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": true,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 89,
+    "mode": "scientific",
+    "mutation": "dup_ws:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": true,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 90,
+    "mode": "artifact",
+    "mutation": "json_delete:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 91,
+    "mode": "provenance",
+    "mutation": "flip:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 92,
+    "mode": "scientific",
+    "mutation": "truncate:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 93,
+    "mode": "artifact",
+    "mutation": "add_file:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 94,
+    "mode": "provenance",
+    "mutation": "flip:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 95,
+    "mode": "scientific",
+    "mutation": "flip:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 96,
+    "mode": "artifact",
+    "mutation": "json_scalar:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 97,
+    "mode": "provenance",
+    "mutation": "dup_ws:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 98,
+    "mode": "scientific",
+    "mutation": "add_file:REPLICATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 99,
+    "mode": "artifact",
+    "mutation": "add_file:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 100,
+    "mode": "provenance",
+    "mutation": "flip:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 101,
+    "mode": "scientific",
+    "mutation": "dup_ws:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 102,
+    "mode": "artifact",
+    "mutation": "flip:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 103,
+    "mode": "provenance",
+    "mutation": "delete_file:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 104,
+    "mode": "scientific",
+    "mutation": "dup_ws:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 105,
+    "mode": "artifact",
+    "mutation": "delete_file:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 106,
+    "mode": "provenance",
+    "mutation": "delete_file:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 107,
+    "mode": "scientific",
+    "mutation": "dup_ws:payload/replication_report.md",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 108,
+    "mode": "artifact",
+    "mutation": "json_scalar:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 109,
+    "mode": "provenance",
+    "mutation": "delete_file:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 110,
+    "mode": "scientific",
+    "mutation": "dup_ws:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 111,
+    "mode": "artifact",
+    "mutation": "dup_ws:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 112,
+    "mode": "provenance",
+    "mutation": "truncate:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 113,
+    "mode": "scientific",
+    "mutation": "json_scalar:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 114,
+    "mode": "artifact",
+    "mutation": "dup_ws:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 115,
+    "mode": "provenance",
+    "mutation": "flip:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 116,
+    "mode": "scientific",
+    "mutation": "dup_ws:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 117,
+    "mode": "artifact",
+    "mutation": "json_scalar:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 118,
+    "mode": "provenance",
+    "mutation": "json_delete:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 119,
+    "mode": "scientific",
+    "mutation": "json_scalar:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 120,
+    "mode": "artifact",
+    "mutation": "json_delete:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 121,
+    "mode": "provenance",
+    "mutation": "json_scalar:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 122,
+    "mode": "scientific",
+    "mutation": "dup_ws:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 123,
+    "mode": "artifact",
+    "mutation": "dup_ws:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 124,
+    "mode": "provenance",
+    "mutation": "flip:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 125,
+    "mode": "scientific",
+    "mutation": "truncate:payload/replication_report.md",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 126,
+    "mode": "artifact",
+    "mutation": "truncate:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 127,
+    "mode": "provenance",
+    "mutation": "flip:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 128,
+    "mode": "scientific",
+    "mutation": "json_delete:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 129,
+    "mode": "artifact",
+    "mutation": "json_scalar:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 130,
+    "mode": "provenance",
+    "mutation": "truncate:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 131,
+    "mode": "scientific",
+    "mutation": "truncate:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 132,
+    "mode": "artifact",
+    "mutation": "flip:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 133,
+    "mode": "provenance",
+    "mutation": "add_file:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 134,
+    "mode": "scientific",
+    "mutation": "add_file:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 135,
+    "mode": "artifact",
+    "mutation": "flip:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 136,
+    "mode": "provenance",
+    "mutation": "delete_file:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 137,
+    "mode": "scientific",
+    "mutation": "delete_file:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 138,
+    "mode": "artifact",
+    "mutation": "json_scalar:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 139,
+    "mode": "provenance",
+    "mutation": "json_scalar:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 140,
+    "mode": "scientific",
+    "mutation": "delete_file:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 141,
+    "mode": "artifact",
+    "mutation": "flip:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 142,
+    "mode": "provenance",
+    "mutation": "json_scalar:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 143,
+    "mode": "scientific",
+    "mutation": "json_delete:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 144,
+    "mode": "artifact",
+    "mutation": "delete_file:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 145,
+    "mode": "provenance",
+    "mutation": "dup_ws:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 146,
+    "mode": "scientific",
+    "mutation": "delete_file:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 147,
+    "mode": "artifact",
+    "mutation": "add_file:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 148,
+    "mode": "provenance",
+    "mutation": "truncate:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 149,
+    "mode": "scientific",
+    "mutation": "json_delete:REPLICATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 150,
+    "mode": "artifact",
+    "mutation": "json_scalar:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 151,
+    "mode": "provenance",
+    "mutation": "json_scalar:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 152,
+    "mode": "scientific",
+    "mutation": "json_delete:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 153,
+    "mode": "artifact",
+    "mutation": "add_file:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 154,
+    "mode": "provenance",
+    "mutation": "json_delete:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 155,
+    "mode": "scientific",
+    "mutation": "dup_ws:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": true,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 156,
+    "mode": "artifact",
+    "mutation": "flip:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 157,
+    "mode": "provenance",
+    "mutation": "add_file:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 158,
+    "mode": "scientific",
+    "mutation": "dup_ws:SIGNATURES.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": true,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 159,
+    "mode": "artifact",
+    "mutation": "delete_file:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 160,
+    "mode": "provenance",
+    "mutation": "add_file:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 161,
+    "mode": "scientific",
+    "mutation": "truncate:REPLICATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 162,
+    "mode": "artifact",
+    "mutation": "dup_ws:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 163,
+    "mode": "provenance",
+    "mutation": "json_scalar:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 164,
+    "mode": "scientific",
+    "mutation": "delete_file:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 165,
+    "mode": "artifact",
+    "mutation": "json_scalar:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 166,
+    "mode": "provenance",
+    "mutation": "flip:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 167,
+    "mode": "scientific",
+    "mutation": "truncate:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 168,
+    "mode": "artifact",
+    "mutation": "json_delete:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 169,
+    "mode": "provenance",
+    "mutation": "json_scalar:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 170,
+    "mode": "scientific",
+    "mutation": "json_scalar:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 171,
+    "mode": "artifact",
+    "mutation": "json_scalar:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 172,
+    "mode": "provenance",
+    "mutation": "flip:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 173,
+    "mode": "scientific",
+    "mutation": "delete_file:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 174,
+    "mode": "artifact",
+    "mutation": "delete_file:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 175,
+    "mode": "provenance",
+    "mutation": "delete_file:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 176,
+    "mode": "scientific",
+    "mutation": "truncate:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 177,
+    "mode": "artifact",
+    "mutation": "dup_ws:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 178,
+    "mode": "provenance",
+    "mutation": "json_delete:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 179,
+    "mode": "scientific",
+    "mutation": "flip:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 180,
+    "mode": "artifact",
+    "mutation": "truncate:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 181,
+    "mode": "provenance",
+    "mutation": "json_delete:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 182,
+    "mode": "scientific",
+    "mutation": "add_file:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 183,
+    "mode": "artifact",
+    "mutation": "flip:MANIFEST.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 184,
+    "mode": "provenance",
+    "mutation": "json_scalar:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 185,
+    "mode": "scientific",
+    "mutation": "truncate:payload/replication_report.md",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 186,
+    "mode": "artifact",
+    "mutation": "dup_ws:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 187,
+    "mode": "provenance",
+    "mutation": "json_delete:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 188,
+    "mode": "scientific",
+    "mutation": "dup_ws:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": true,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 189,
+    "mode": "artifact",
+    "mutation": "json_delete:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 190,
+    "mode": "provenance",
+    "mutation": "flip:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 191,
+    "mode": "scientific",
+    "mutation": "delete_file:REPLICATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 192,
+    "mode": "artifact",
+    "mutation": "json_delete:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 193,
+    "mode": "provenance",
+    "mutation": "json_delete:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 194,
+    "mode": "scientific",
+    "mutation": "truncate:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 195,
+    "mode": "artifact",
+    "mutation": "flip:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 196,
+    "mode": "provenance",
+    "mutation": "truncate:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 197,
+    "mode": "scientific",
+    "mutation": "delete_file:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 198,
+    "mode": "artifact",
+    "mutation": "add_file:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 199,
+    "mode": "provenance",
+    "mutation": "dup_ws:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 200,
+    "mode": "scientific",
+    "mutation": "dup_ws:SIGNATURES.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": true,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 201,
+    "mode": "artifact",
+    "mutation": "json_scalar:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 202,
+    "mode": "provenance",
+    "mutation": "truncate:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 203,
+    "mode": "scientific",
+    "mutation": "flip:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 204,
+    "mode": "artifact",
+    "mutation": "dup_ws:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 205,
+    "mode": "provenance",
+    "mutation": "truncate:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 206,
+    "mode": "scientific",
+    "mutation": "flip:payload/replication_report.md",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 207,
+    "mode": "artifact",
+    "mutation": "json_scalar:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 208,
+    "mode": "provenance",
+    "mutation": "truncate:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 209,
+    "mode": "scientific",
+    "mutation": "flip:REPLICATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 210,
+    "mode": "artifact",
+    "mutation": "json_delete:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 211,
+    "mode": "provenance",
+    "mutation": "delete_file:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 212,
+    "mode": "scientific",
+    "mutation": "dup_ws:payload/replication_report.md",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 213,
+    "mode": "artifact",
+    "mutation": "dup_ws:SIGNATURES.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": true,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 214,
+    "mode": "provenance",
+    "mutation": "truncate:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 215,
+    "mode": "scientific",
+    "mutation": "flip:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 216,
+    "mode": "artifact",
+    "mutation": "dup_ws:SIGNATURES.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": true,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 217,
+    "mode": "provenance",
+    "mutation": "add_file:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 218,
+    "mode": "scientific",
+    "mutation": "delete_file:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 219,
+    "mode": "artifact",
+    "mutation": "json_scalar:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 220,
+    "mode": "provenance",
+    "mutation": "dup_ws:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": true,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 221,
+    "mode": "scientific",
+    "mutation": "add_file:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 222,
+    "mode": "artifact",
+    "mutation": "truncate:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 223,
+    "mode": "provenance",
+    "mutation": "json_delete:RUN_RECORD.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 224,
+    "mode": "scientific",
+    "mutation": "json_scalar:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 225,
+    "mode": "artifact",
+    "mutation": "json_scalar:payload/statistics.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 226,
+    "mode": "provenance",
+    "mutation": "flip:INDEX.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 227,
+    "mode": "scientific",
+    "mutation": "delete_file:payload/replication_report.md",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 228,
+    "mode": "artifact",
+    "mutation": "json_scalar:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 229,
+    "mode": "provenance",
+    "mutation": "delete_file:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 230,
+    "mode": "scientific",
+    "mutation": "json_delete:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 231,
+    "mode": "artifact",
+    "mutation": "add_file:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 232,
+    "mode": "provenance",
+    "mutation": "json_delete:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 233,
+    "mode": "scientific",
+    "mutation": "delete_file:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 234,
+    "mode": "artifact",
+    "mutation": "json_scalar:PREREGISTRATION.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 235,
+    "mode": "provenance",
+    "mutation": "delete_file:payload/raw_results.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 236,
+    "mode": "scientific",
+    "mutation": "flip:TIMESTAMPS.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 237,
+    "mode": "artifact",
+    "mutation": "dup_ws:OMEGA_SEAL.json",
+    "changed": true,
+    "verdict": "ALLOW",
+    "semantic_noop": true,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 238,
+    "mode": "provenance",
+    "mutation": "flip:MERKLE_ROOT.txt",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   },
+   {
+    "i": 239,
+    "mode": "scientific",
+    "mutation": "flip:SIGNATURES.json",
+    "changed": true,
+    "verdict": "DENY",
+    "semantic_noop": false,
+    "by_design": false,
+    "unexpected_allow": false
+   }
+  ],
+  "rfc3161": [
+   {
+    "id": "R0",
+    "case": "valid RFC 3161 prereg + run tokens (Sectigo), pinned chain",
+    "expected": "ALLOW",
+    "observed": "ALLOW",
+    "pass": true
+   },
+   {
+    "id": "R1",
+    "case": "tokens swapped between prereg and run (re-signed by publisher)",
+    "expected": "DENY",
+    "observed": "DENY",
+    "pass": true
+   },
+   {
+    "id": "R2",
+    "case": "prereg edited after it was timestamped (re-signed by publisher)",
+    "expected": "DENY",
+    "observed": "DENY",
+    "pass": true
+   },
+   {
+    "id": "R3",
+    "case": "declared time differs from the token's genTime",
+    "expected": "DENY",
+    "observed": "DENY",
+    "pass": true
+   },
+   {
+    "id": "R4",
+    "case": "operator-held Ed25519 'TSA' token when the root requires an external TSA",
+    "expected": "DENY",
+    "observed": "DENY",
+    "pass": true
+   },
+   {
+    "id": "R5",
+    "case": "corrupted RFC 3161 token bytes (re-signed by publisher)",
+    "expected": "DENY",
+    "observed": "DENY",
+    "pass": true
+   },
+   {
+    "id": "R6",
+    "case": "token path traversal",
+    "expected": "DENY",
+    "observed": "DENY",
+    "pass": true
+   },
+   {
+    "id": "R7",
+    "case": "TSA chain file swapped after root signing",
+    "expected": "DENY",
+    "observed": "DENY",
+    "pass": true
+   },
+   {
+    "id": "R8",
+    "case": "backdated prereg: external clock shows prereg timestamped after the run",
+    "expected": "DENY",
+    "observed": "DENY",
+    "pass": true
+   }
+  ],
+  "residual_risk": [
+   {
+    "case": "attacker holds the unrevoked publisher private key and forges a new bundle",
+    "artifact_mode": "ALLOW",
+    "scientific_mode": "DENY",
+    "interpretation": "ALLOW in artifact mode is inherent: a valid signature from an authorised, unrevoked key is what artifact mode checks. Mitigations are revocation, an external transparency log, and scientific mode, which additionally requires an independent replicator key the publisher does not hold."
+   }
+  ],
+  "strip_timestamps": [
+   {
+    "bundle_required_mode": "provenance",
+    "requested_mode": "artifact",
+    "verdict": "DENY",
+    "pass": true
+   },
+   {
+    "bundle_required_mode": "provenance",
+    "requested_mode": "provenance",
+    "verdict": "DENY",
+    "pass": true
+   },
+   {
+    "bundle_required_mode": "provenance",
+    "requested_mode": "scientific",
+    "verdict": "DENY",
+    "pass": true
+   },
+   {
+    "bundle_required_mode": "scientific",
+    "requested_mode": "artifact",
+    "verdict": "DENY",
+    "pass": true
+   },
+   {
+    "bundle_required_mode": "scientific",
+    "requested_mode": "provenance",
+    "verdict": "DENY",
+    "pass": true
+   },
+   {
+    "bundle_required_mode": "scientific",
+    "requested_mode": "scientific",
+    "verdict": "DENY",
+    "pass": true
+   }
+  ]
+ }
+}
