@@ -8,9 +8,9 @@
  "authorizes_note": "artifact integrity only; does not authorize a scientific claim",
  "payload": {
   "package": "CAIN43_GENESIS_2026-12-11",
-  "merkle_root": "c9e3a421bdc8643f1aab24e21e30ad00ed7e455602f60f30ada9d57e51c81aab",
-  "file_count": 123,
-  "total_bytes": 1926333,
+  "merkle_root": "f72a8b35e62f9e12873782462335a6dcd8bd87b4a0333772ccc29e62aac01c10",
+  "file_count": 124,
+  "total_bytes": 1928753,
   "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
   "scope": "artifact integrity of this CAIN-43 package only",
   "not_an_omega_seal": true,
@@ -22,7 +22,7 @@
    "NOT TESTED": 0
   }
  },
- "signature_b64": "sI6qhVEUALAyNprgQ8WcyYS4tdApDXQ1pUKqgT7x9lyV/DfCza7kjiaPMTYT6a/cwmibMFz5YCMZhuEcNIxSBw==",
+ "signature_b64": "WovH42vD6Tvs+u+i74V5nDRwI1KVrk/0JT/iQfRESGnflk/1pPT2/A7J9uNLoBvOIeYzt2B7yaPt8cVWTUBJCg==",
  "public_key_b64": "FbpQbSnezuwCgtrnHZd2hYQtfElyLXTI3uGqaVEBsO0=",
  "key_id": "cain43/2026-12-11"
 }

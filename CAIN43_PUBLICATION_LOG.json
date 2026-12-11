@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.cain43.publication_log.v1",
+ "generated_at": "2026-12-11T20:35:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "surfaces": {
+  "github": {
+   "url": "https://github.com/cainstudio/cain43-genesis",
+   "status": "SUCCESS",
+   "initial_commit": "63dad2a1994e2e3938db6f72dfc434985ea9ce91",
+   "note": "this log is in a later commit"
+  },
+  "huggingface": {
+   "url": "https://huggingface.co/spaces/vicentenoriega/CAIN-42/tree/main/cain43-genesis",
+   "status": "SUCCESS",
+   "initial_commit": "6c642ff4f60d027e6e5befa938ec866f1ecb64c1"
+  },
+  "cainstudio": {
+   "url": "https://cainstudio.online/cain43-genesis-2026-12-11.html",
+   "status": "SUCCESS",
+   "http": 200
+  },
+  "mcpgate": {
+   "url": "https://mcpgate.online/cain43-genesis-2026-12-11.html",
+   "status": "SUCCESS",
+   "http": 200
+  },
+  "clawx": {
+   "url": "https://clawx.click/cain43-genesis-2026-12-11.html",
+   "status": "SUCCESS",
+   "http": 200
+  },
+  "observatory": {
+   "url": "https://clawx.click/rsi-observatory.html",
+   "status": "SUCCESS",
+   "http": 200,
+   "banner_present": true
+  },
+  "cockpit": {
+   "url": "https://clawx.click/rsi-cockpit.html",
+   "status": "SUCCESS",
+   "http": 200,
+   "banner_present": true
+  }
+ },
+ "homepage_banner_observed": false,
+ "not_claimed": [
+  "independent review",
+  "independent replication",
+  "external security review",
+  "homepage banner"
+ ]
+}

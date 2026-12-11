@@ -176,7 +176,9 @@ Independent replication: **0** (BLOCKED).
 - `MERKLE_MANIFEST.json` records the file tree and Merkle root.
 - `FINAL_OMEGA_SEAL_RECORD.json` is a **local remediation seal**, not an official
   OMEGA seal; `authorizes: false`.
-- `VERIFY_PACKAGE.py` returns PASS.
+- `VERIFY_PACKAGE.py` returns **PASS** (Merkle root, seal signature, SHA256SUMS).
+- GitHub initial commit `63dad2a1…`; Hugging Face initial commit `6c642ff4…`;
+  three live CAIN-43 pages return HTTP 200.
 
 ---
 

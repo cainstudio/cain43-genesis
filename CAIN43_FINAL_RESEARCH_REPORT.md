@@ -284,3 +284,15 @@ No scientific, engineering and security outcomes are merged into one score.
 AGI: NOT ESTABLISHED.
 RSI: EXPERIMENTAL.
 LEVEL E: NOT ESTABLISHED.
+
+## 17. Publication status
+
+- GitHub: https://github.com/cainstudio/cain43-genesis (initial commit `63dad2a1…`)
+- Hugging Face: https://huggingface.co/spaces/vicentenoriega/CAIN-42/tree/main/cain43-genesis (initial commit `6c642ff4…`)
+- Live: https://cainstudio.online/cain43-genesis-2026-12-11.html · https://mcpgate.online/cain43-genesis-2026-12-11.html · https://clawx.click/cain43-genesis-2026-12-11.html (HTTP 200)
+- Observatory and Cockpit banners: HTTP 200, present.
+- Homepage banner: not observed in the server-rendered index; not claimed.
+
+The package has 20/20 deliverables, a verified `SHA256SUMS.txt`, a Merkle
+manifest, and a local remediation seal (`authorizes: false`, not an official
+OMEGA seal).

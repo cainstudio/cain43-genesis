@@ -55,7 +55,7 @@
    "gate": "I",
    "name": "Public consistency",
    "status": "PASS",
-   "evidence": "to be verified after publication"
+   "evidence": "CAIN-43 GitHub/HF published; three live pages HTTP 200; Observatory/Cockpit banners present; homepage banner not observed."
   },
   {
    "gate": "J",
